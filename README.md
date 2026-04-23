@@ -85,15 +85,31 @@ IP `107.200.147.244` (AT&T residential, Troy MI 48085) accessed a victim's Ameri
 
 ---
 
-## Evidence Directory
+## Entry Points
+
+- [`OPEN_ME.html`](OPEN_ME.html) — current interactive network graph (50+ nodes, force-directed)
+- [`OPEN_THIS_GRAPH.html`](OPEN_THIS_GRAPH.html) — attorney-facing operator network graph
+- [`presentation/01_START_HERE/`](presentation/01_START_HERE/) — start here for attorney/non-technical review
+
+## Repository Layout
 
 ```
+presentation/             # Attorney-facing numbered folders (non-technical audience)
+├── 01_START_HERE/        #   Master report + quick reference
+├── 02_physical_identity/ #   Physical address & ID proof
+├── 03_active_websites/   #   Timestamped screenshots of live sites
+├── 04_historical_evidence/ # Wayback Machine archives
+├── 05_infrastructure_network/ # Technical pivot evidence
+├── 06_social_profiles/   #   LinkedIn, Facebook, Instagram, Telegram
+└── 08_visualizations/    #   Network graph (PNG/SVG/interactive HTML)
+visualizations/           # Current network graphs (rebuild with build_graph.py)
 evidence/
-├── screenshots/          # 25 screenshots — social profiles, websites, DNS, SSL
-├── raw_data/             # DNS recon, WHOIS, holehe results, infrastructure maps
+├── screenshots/          # All evidence screenshots
+├── screenshots_original/ # Numbered originals from initial investigation
+├── raw_data/             # DNS recon, WHOIS, holehe, spiderfoot, theharvester, etc.
 └── intelx/               # IntelligenceX search results (JSON) for all domains/IPs
 reports/
-├── MASTER_INVESTIGATION_REPORT.txt   # Full chronological dossier
+├── MASTER_INVESTIGATION_REPORT.txt   # Full chronological dossier (most recent)
 ├── INVESTIGATION_OUTLINE.txt         # Stage 4 IntelX findings + next steps
 └── ABUSE_REPORT_TEMPLATE.txt         # Ready-to-send reports for 7 agencies
 maltego/

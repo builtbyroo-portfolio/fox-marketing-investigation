@@ -1,0 +1,68 @@
+================================================================
+SPIDERFOOT SCAN — foxmarketing.cc
+================================================================
+DATE   : 2026-04-11
+TOOL   : SpiderFoot 4.0.0 (passive mode, 120s timeout)
+TARGET : foxmarketing.cc
+MODULES: 351 passive modules enabled
+================================================================
+
+DOMAIN REGISTRATION:
+  Registrar : GoDaddy.com, LLC
+  Created   : 2024-08-02
+  Expires   : 2027-08-02
+  NS        : NS9.PRIVATESEVER.COM, NS10.PRIVATESEVER.COM
+  DNSSEC    : unsigned
+  Privacy   : Domains By Proxy, LLC (Tempe, AZ — GoDaddy privacy service)
+
+SOCIAL MEDIA LINKS (found embedded in foxmarketing.cc page source):
+  LinkedIn  : https://www.linkedin.com/company/foxxmarketing
+  Facebook  : https://www.facebook.com/foxmarketing.fm
+              Profile ID: fb://profile/61555376012887
+  Instagram : https://www.instagram.com/foxmarketing.fm
+              @foxmarketing.fm — 3 followers, 0 following, 4 posts (new/sparse)
+
+NOTE: Social handles use @foxmarketing.fm (not .cc). The .fm TLD is not registered
+as a domain (foxmarketing.fm = DOMAIN NOT FOUND in WHOIS). This is just a social 
+media username choice — the operator chose .fm as a "catchy" handle for 
+"Fox Marketing."
+
+SITE PAGES DISCOVERED:
+  /telemarketing
+  /support-staffing
+  /social-media
+  /digital-marketing
+  /why-choose-us
+  /home
+  /about
+
+EXTERNAL DEPENDENCIES:
+  Developer  : https://infiniteetech.com/ (linked in page source)
+  Fonts      : fonts.googleapis.com, fonts.gstatic.com
+  Icons      : cdnjs.cloudflare.com (Font Awesome 6.4.0)
+  Images     : images.unsplash.com (stock photos)
+
+SIMILAR DOMAINS (SpiderFoot auto-generated):
+  foxmarketing.au (similar TLD variation)
+
+COUNTRY NOTE:
+  .cc TLD = Cocos Islands (keeling), but used as a generic TLD by 
+  commercial entities (similar to .io = British Indian Ocean Territory)
+
+================================================================
+FOXMARKETING.CC SERVICE PAGES — KEY TEXT EXCERPTS
+================================================================
+
+/telemarketing:
+  "7+ years of experience"
+  "100% TCPA compliant"
+  "100% organic traffic"
+  Insurance types: Healthcare/ACA, Medicare, Life, Auto, Final Expense
+  Inbound BPO: Restaurant Ordering, Toll-Free support
+  Outbound: Lead generation, appointment setting
+
+/telemarketing (STAFFING):
+  "dedicated offshore team"
+  "BPO support"
+  "fully-managed offshore support center"
+

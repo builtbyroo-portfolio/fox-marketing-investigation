@@ -1,0 +1,10 @@
+[19:43:02] Investigation started: zach  |  depth: 2
+[19:43:02] Investigator: raze  |  Case: 1234
+[19:43:02] IP: 107.200.147.244
+[19:43:07] [depth=1] Email pivot: abuse@att.net
+[19:44:21] [depth=1] Email pivot: ipadmin@att.com
+[19:45:36] [depth=1] Email pivot: rm-ipspecialist@att.com
+[19:46:50] [depth=1] Email pivot: routing_poc@att.com
+[19:48:02] [depth=2] Email pivot: domainabuse@cscglobal.com
+[19:49:17] [depth=2] IP pivot: 144.160.155.43
+[19:49:17] [depth=2] IP pivot: 144.160.36.42

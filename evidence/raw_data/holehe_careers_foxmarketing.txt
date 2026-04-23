@@ -1,0 +1,39 @@
+================================================================
+HOLEHE RESULTS — careers@foxmarketing.cc
+================================================================
+DATE: 2026-04-11
+TOOL: holehe (virtualenv: operator_toolbox-X2A_8faL)
+SITES CHECKED: 123
+TIME: 13.09 seconds
+
+RESULT: No confirmed positive accounts ([+]) found.
+        The majority of results are [x] (rate limited) which is inconclusive.
+
+Notable checks:
+  [-] archive.org     (NOT used — contrast: sales@privatesever.com IS on archive.org)
+  [-] twitter.com
+  [-] freelancer.com
+  [-] wordpress.com
+  [-] spotify.com
+  [-] quora.com
+  [-] instagram.com
+  [-] protonmail.ch
+
+Legend: [+]=Email used  [-]=Email not used  [x]=Rate limited  [!]=Error
+
+================================================================
+HOLEHE RESULTS — sales@privatesever.com (from prior session)
+================================================================
+  [+] archive.org — CONFIRMED account at archive.org
+
+================================================================
+HOLEHE RESULTS — info@foxmarketing.cc (from prior session)
+================================================================
+  No positive accounts found across 123 sites.
+
+================================================================
+HOLEHE RESULTS — info@bestusaleads.com (this session)
+================================================================
+  No positive accounts found across 123 sites checked.
+  All results: [-] not used or [!] errors — no confirmed registrations.
+

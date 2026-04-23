@@ -1,0 +1,74 @@
+===== srsportal.com — partner portal host =====
+;; communications error to 192.168.1.1#53: timed out
+72.22.93.3
+HTTP/2 200 
+date: Sat, 11 Apr 2026 14:22:26 GMT
+server: Apache
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+x-csrf-protection: OWASP CSRFP 1.0.0
+set-cookie: PHPSESSID=d93dd42e7055fd7d996d96066061e6d4; expires=Sat, 11 Apr 2026 14:51:26 GMT; Max-Age=1740; path=/; secure; HttpOnly
+set-cookie: PHPSESSID=d93dd42e7055fd7d996d96066061e6d4; expires=Sat, 11 Apr 2026 14:51:26 GMT; Max-Age=1740; path=/; secure; SameSite=None
+set-cookie: cart_items=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; secure; SameSite=None
+set-cookie: userloggedin=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; secure; SameSite=None
+set-cookie: selected_lang=en; expires=Tue, 10 Apr 2029 14:22:26 GMT; Max-Age=94608000; path=/; secure; SameSite=None
+set-cookie: goRhUe86a0=1735afe5346bd152d68163d05cc73224; expires=Sat, 11 Apr 2026 14:52:26 GMT; Max-Age=1800; path=/; secure; SameSite=lax
+vary: Accept-Encoding
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Reseller Section</title>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+@import url(ui/partnersite/themes/ClassicBlue/css/common/partnersite-login.css?v=bb14ed7a0290b4b8ee099c4c0f4f5d73&sitetype=partnersite);
+						<form name="change_lang" method="POST" action="index.php?action=change_lang">
+							<select name="language"	onchange="javascript:document.change_lang.submit();">
+	activeList[8] = 'enterpriseemail';
+				    <h1>
+				            <li>Comprehensive Product Portfolio - Domains, Hosting, Email,Site builder and more...</li>
+			<li><a href="reseller.php?action=product&val=mailhosting">Email with Antispam and Antivirus</a></li>
+
+===== srsportal.com WHOIS =====
+   Domain Name: SRSPORTAL.COM
+   Registrar WHOIS Server: whois.PublicDomainRegistry.com
+   Registrar URL: http://www.publicdomainregistry.com
+   Updated Date: 2022-05-06T14:43:47Z
+   Registry Expiry Date: 2027-12-23T20:03:39Z
+   Registrar: PDR Ltd. d/b/a PublicDomainRegistry.com
+   Registrar IANA ID: 303
+   Registrar Abuse Contact Email: abuse-contact@publicdomainregistry.com
+   Registrar Abuse Contact Phone: +1.2013775952
+   Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+   Name Server: US2.EARTH.ORDERBOX-DNS.COM
+   Name Server: US2.MARS.ORDERBOX-DNS.COM
+   Name Server: US2.MERCURY.ORDERBOX-DNS.COM
+   Name Server: US2.VENUS.ORDERBOX-DNS.COM
+   URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
+>>> Last update of whois database: 2026-04-11T14:22:12Z <<<
+For more information on Whois status codes, please visit https://icann.org/epp
+NOTICE: The expiration date displayed in this record is the date the
+registrar's sponsorship of the domain name registration in the registry is
+currently set to expire. This date does not necessarily reflect the expiration
+
+===== crt.sh: srsportal.com =====
+*.partnersite.srsportal.com
+*.srsportal.com
+*.supersite2.srsportal.com
+partnersite.srsportal.com
+srsportal.com
+supersite2.srsportal.com
+
+===== kb.pvtdomain.com — WordPress knowledge base =====
+--- WP Users API ---
+ID: 1 | Name: Domain Hoster | Slug: myteka | Link: https://kb.pvtdomain.com/author/myteka/
+--- WP Posts (recent) ---
+Title: How to install WordPress manually in cPanel? | Date: 2021-06-29T11:33:10 | Author: 1
+Title: How to g configure email in MS Outlook on Windows? | Date: 2021-06-18T08:37:18 | Author: 1
+Title: How to add/edit/delete DNS records in cPanel? | Date: 2021-06-17T13:30:11 | Author: 1
+--- WP Pages ---
+--- WP REST API namespaces ---
+Name: Domain, Hosting, VPS Server Issues and Solutions
+Description: 
+URL: https://kb.pvtdomain.com
+Home: https://kb.pvtdomain.com
+Namespaces: ['oembed/1.0', 'aioseo/v1', 'wp/v2', 'wp-site-health/v1', 'wp-block-editor/v1']

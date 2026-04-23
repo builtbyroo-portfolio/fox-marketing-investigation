@@ -1,0 +1,196 @@
+================================================================
+SCREENSHOT EVIDENCE INDEX
+================================================================
+CASE   : BUL Telemarketing / bestusaleads.com / foxmarketing.cc
+DATE   : 2026-04-11
+TOOL   : Chromium 146 headless, ImageMagick, pdftoppm
+TOTAL  : 37 files (PNG + PDF)
+================================================================
+
+--- FOXMARKETING.CC (ACTIVE OPERATION) ---
+
+01_foxmarketing_cc_homepage.png
+   foxmarketing.cc live homepage — "Trusted Global Marketing Agency",
+   targets USA/Canada/UK/Australia for insurance telemarketing
+   Captured: 2026-04-11 11:20
+
+02_foxmarketing_cc_telemarketing.png
+   /telemarketing service page — "7+ years experience", "100% TCPA compliant",
+   insurance types listed (Healthcare/ACA, Medicare, Life, Auto, Final Expense)
+   Captured: 2026-04-11 11:20
+
+03_monthlyreport_foxmarketing_cc.png
+   monthlyreport.foxmarketing.cc — 403 Forbidden (internal reporting system exists)
+   Captured: 2026-04-11 11:20
+
+18_foxmarketing_full_page.pdf  [8 pages]
+18_fox_page1.png through 18_fox_page8.png
+   Full PDF render of foxmarketing.cc (all 8 pages, timestamped 4/11/26 11:42 AM)
+   Page 8 shows footer: "Designed & Developed by InfiniteeTech"
+   URL visible: https://foxmarketing.cc/
+
+--- PVTDOMAIN.COM (LAHORE, PAKISTAN — PHYSICAL ADDRESS) ---
+
+04_pvtdomain_com_homepage.png
+   pvtdomain.com — "Domain Registration & Web Hosting Pakistan"
+   Establishes this is a Pakistan-based hosting company
+   Captured: 2026-04-11 11:21
+
+05_pvtdomain_com_contact_LAHORE_ADDRESS.png
+05b_pvtdomain_contact_address_zoom.png
+05c_pvtdomain_address_CROPPED.png  *** KEY EVIDENCE ***
+   pvtdomain.com contact page showing:
+   - PVT DOMAIN, PL-20 Siddiq Trade Center, Gulberg III, Lahore, Pakistan
+   - E-Mail: sales@pvtdomain.com
+   - L-Line: +92 42 35781666
+   - Cell: +92 312 4188424 & +92 336 4475528
+   - Technical dept Mail: sales@privatesever.com (links pvtdomain ↔ privatesever)
+   Captured: 2026-04-11 11:21-22
+
+--- OPERATOR INFRASTRUCTURE ---
+
+06_privatesever_com_homepage.png
+   privatesever.com — "Name Servers for Domains / Your Best Web Hosting Services"
+   This is the operator's nameserver infrastructure
+   Captured: 2026-04-11 11:21
+
+07_infiniteetech_com_homepage.png
+   infiniteetech.com — "AI-Driven Technology / Innovative IT Solutions"
+   Developer of foxmarketing.cc. Uses NS19/NS20.PRIVATESEVER.COM (same as foxmarketing.cc)
+   Captured: 2026-04-11 11:21
+
+20_NS_LINK_infiniteetech_privatesever.png  *** KEY EVIDENCE ***
+   Terminal-style annotation showing WHOIS evidence:
+   - infiniteetech.com NS: NS19/NS20.PRIVATESEVER.COM
+   - foxmarketing.cc NS: NS9/NS10.PRIVATESEVER.COM
+   = InfiniteeTech is part of operator network, not a third-party developer
+   Created: 2026-04-11
+
+--- WORDPRESS / USERNAME myteka ---
+
+08_kb_pvtdomain_com_myteka_author.png
+   kb.pvtdomain.com/author/myteka/ — WordPress author page
+   Shows "myteka" username with display name "Domain Hoster"
+   Captured: 2026-04-11 11:22
+
+09_kb_pvtdomain_com_homepage.png
+   kb.pvtdomain.com homepage — "Domain, Hosting, VPS Server Issues and Solutions"
+   The operator's knowledge base / support site
+   Captured: 2026-04-11 11:23
+
+22_wp_api_myteka_user_LIVE.png  *** KEY EVIDENCE ***
+   Live WordPress REST API response: kb.pvtdomain.com/wp-json/wp/v2/users/1
+   Shows: id=1, name="Domain Hoster", slug="myteka"
+   Gravatar hash: 92d8fd65b68ad6dd21636f096558c646
+   Captured: 2026-04-11 11:46
+
+24_gravatar_profile_myteka.png
+   Gravatar profile linked to the WP API email hash
+   Display name on Gravatar: "winshost" (operator's alternate username)
+   Captured: 2026-04-11 11:46
+
+--- BESTUSALEADS.COM (LEGACY OPERATION) ---
+
+10_bestusaleads_com_current.png
+   bestusaleads.com current state (2026-04-11)
+   Captured: 2026-04-11 11:23
+
+11_bestusaleads_aboutus_2023_ARCHIVED.png
+   Wayback Machine: bestusaleads.com/about-us/ (Sep 25, 2023)
+   Shows Wayback Machine banner with archive date
+   Captured: 2026-04-11 11:23
+
+12_bestusaleads_contactus_2023_PK_PHONE.png  *** KEY EVIDENCE ***
+   Wayback Machine: bestusaleads.com/contact-us/ (Sep 25, 2023)
+   Clearly shows:
+   - Phone: 0347-0592035 / +92 347 0592035 (Pakistan mobile)
+   - Email: info@bestusaleads.com
+   Wayback banner confirms archive date: 25 Sep 2023
+   Captured: 2026-04-11 11:23
+
+13_bestusaleads_homepage_2021_VOIP.png
+   Wayback Machine: bestusaleads.com homepage (Dec 16, 2021)
+   Shows US VoIP numbers: +1 314-834-4425 and +1 314-763-3511
+   These are St. Louis, MO area code virtual numbers used to front the operation
+   Captured: 2026-04-11 11:24
+
+--- SOCIAL MEDIA PROFILES ---
+
+14_linkedin_foxxmarketing_company.png
+14b_linkedin_foxxmarketing_DETAILS.png
+14c_linkedin_about_FMSERVICE.png
+14e_linkedin_company_details_panel.png  *** KEY EVIDENCE ***
+   LinkedIn company page: linkedin.com/company/foxxmarketing
+   Details (14e shows clearly):
+   - Website: foxmarketing.cc
+   - Industry: IT Services and IT Consulting
+   - Company size: 11-50 employees
+   - Headquarters: Karachi, Sindh  /  Primary location: Karachi, Sindh 75950, PK
+   - Type: Partnership
+   - Founded: 2018
+   About section (14c): "Fox Marketing, a subsidiary of FM Service"
+   Captured: 2026-04-11 11:26-34
+
+15_facebook_foxmarketing_fm.png
+   Facebook: facebook.com/foxmarketing.fm (Profile ID: 61555376012887)
+   Handle @foxmarketing.fm confirmed live
+   Captured: 2026-04-11 11:26
+
+16_instagram_foxmarketing_fm.png
+   Instagram: @foxmarketing.fm — 4 posts, 3 followers
+   Bio: "Delivering online success through: Web design, social cap, Call Centre"
+   Eid Mubarak posts visible (Islamic operator, Pakistan)
+   Captured: 2026-04-11 11:26
+
+17_telegram_myteka.png
+   Telegram: t.me/myteka — confirmed active handle
+   "If you have Telegram, you can contact @myteka right away"
+   Captured: 2026-04-11 12:04
+
+--- CERTIFICATE TRANSPARENCY ---
+
+19_crtsh_foxmarketing_cc_certs.png
+   crt.sh results for foxmarketing.cc
+   Shows all SSL certificates issued, subdomains discovered via CT logs
+   Captured: 2026-04-11 11:35
+
+21_crtsh_pvtdomain_subdomains.png
+   crt.sh results for pvtdomain.com
+   Shows extensive subdomain infrastructure
+   Captured: 2026-04-11 11:45
+
+--- RESELLER / HOSTING INFRASTRUCTURE ---
+
+23_partner_portal_srsportal.png
+   partner.pvtdomain.com → redirects to SRS Portal reseller login
+   Shows pvtdomain.com is a registered hosting reseller ("Wils Hosting" program)
+   Confirms the operator runs a commercial web hosting reseller business
+   Captured: 2026-04-11 11:46
+
+================================================================
+KEY PHONE NUMBERS CONFIRMED IN SCREENSHOTS:
+================================================================
++92 347 0592035  — Pakistan mobile (Screenshot 12)
++92 42 35781666  — Lahore landline (Screenshot 05c)
++92 312 4188424  — Pakistan mobile (Screenshot 05c)
++92 336 4475528  — Pakistan mobile (Screenshot 05c)
++1 314-834-4425  — US VoIP St. Louis (Screenshot 13)
++1 314-763-3511  — US VoIP St. Louis (Screenshot 13)
+
+================================================================
+PHYSICAL ADDRESS CONFIRMED IN SCREENSHOT:
+================================================================
+PVT DOMAIN
+PL-20 Siddiq Trade Center
+Gulberg III, Lahore, Pakistan
+(Screenshot 05c_pvtdomain_address_CROPPED.png)
+
+================================================================
+PAKISTAN CONFIRMED BY:
+================================================================
+1. +92 country code on phone numbers (Screenshots 05c, 12)
+2. LinkedIn HQ: Karachi, Sindh 75950, PK (Screenshot 14e)
+3. Instagram Eid Mubarak posts (Screenshot 16)
+4. pvtdomain.com markets explicitly to Pakistan (Screenshot 04)
+5. Physical address: Lahore, Pakistan (Screenshot 05c)
+================================================================

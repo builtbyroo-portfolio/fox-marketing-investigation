@@ -1,0 +1,115 @@
+===== Interesting subdomains from crt.sh — resolving and scraping =====
+
+--- who.pvtdomain.com => 51.161.209.19 ---
+HTTP/1.1 403 Forbidden
+Date: Sat, 11 Apr 2026 14:21:14 GMT
+Server: Apache
+Content-Type: text/html; charset=iso-8859-1
+
+HTTP/1.1 403 Forbidden
+Date: Sat, 11 Apr 2026 14:21:14 GMT
+Server: Apache
+Content-Type: text/html; charset=iso-8859-1
+
+CONTENT: <title>403 Forbidden</title>
+<h1>Forbidden</h1>
+
+--- who.privatesever.com => (no A record) ---
+
+--- partner.pvtdomain.com => 162.215.231.72 ---
+HTTP/1.1 307 Temporary Redirect
+content-length: 0
+location: https://pvt.partnersite.srsportal.com/
+cache-control: no-cache
+
+HTTP/1.1 307 Temporary Redirect
+content-length: 0
+location: https://pvt.partnersite.srsportal.com/
+cache-control: no-cache
+
+CONTENT: <title>Reseller Section</title>
+				    <h1>
+
+--- win.pvtdomain.com => 51.161.209.34 ---
+HTTP/1.1 404 Not Found
+Content-Length: 315
+Content-Type: text/html; charset=us-ascii
+Server: Microsoft-HTTPAPI/2.0
+Date: Sat, 11 Apr 2026 14:21:27 GMT
+
+--- wp.pvtdomain.com => 51.89.192.109 ---
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:21:29 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+Content-Length: 163
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: text/html
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:21:29 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+
+--- kb.pvtdomain.com => 51.161.209.19 ---
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:21:31 GMT
+Server: Apache
+Link: <https://kb.pvtdomain.com/wp-json/>; rel="https://api.w.org/"
+Content-Type: text/html; charset=UTF-8
+
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:21:32 GMT
+Server: Apache
+Link: <https://kb.pvtdomain.com/wp-json/>; rel="https://api.w.org/"
+Content-Type: text/html; charset=UTF-8
+CONTENT: 	<title>Domain, Hosting, VPS Server Issues and Solutions -</title>
+
+--- sheet.privatesever.com => 51.79.230.235 ---
+HTTP/1.1 403 Forbidden
+Date: Sat, 11 Apr 2026 14:21:35 GMT
+Server: Apache
+Content-Type: text/html; charset=iso-8859-1
+
+HTTP/1.1 403 Forbidden
+Date: Sat, 11 Apr 2026 14:21:36 GMT
+Server: Apache
+Content-Type: text/html; charset=iso-8859-1
+
+CONTENT: <title>403 Forbidden</title>
+<h1>Forbidden</h1>
+
+--- own.privatesever.com => (no A record) ---
+
+--- op.privatesever.com => (no A record) ---
+
+--- mm.privatesever.com => 149.102.136.18 ---
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:21:38 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+Content-Length: 163
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: text/html
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:21:39 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+
+--- webmail.foxmarketing.cc => (no A record) ---
+
+--- cpanel.foxmarketing.cc => (no A record) ---
+
+--- whm.cp.privatesever.com => (no A record) ---
+
+--- whm.dl.pvtdomain.com => (no A record) ---
+
+===== pvtdomain.com.185-177-125-110.cpanel.site (cPanel temp domain) =====
+185.177.125.110

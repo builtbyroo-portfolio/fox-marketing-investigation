@@ -1,0 +1,14 @@
+===== USERNAME: myteka =====
+--- Profil3r ---
+
+--- Manual platform checks for 'myteka' ---
+405 | https://www.linkedin.com/in/myteka
+404 | https://github.com/myteka
+403 | https://twitter.com/myteka
+200 | https://www.facebook.com/myteka
+200 | https://www.instagram.com/myteka
+200 | https://kb.pvtdomain.com/author/myteka/
+500 | https://www.fiverr.com/myteka
+403 | https://www.upwork.com/freelancers/~myteka
+200 | https://reddit.com/user/myteka
+200 | https://t.me/myteka

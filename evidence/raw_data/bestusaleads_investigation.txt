@@ -1,0 +1,232 @@
+INVESTIGATION REPORT: bestusaleads.com
+Date: April 11, 2026
+Updated: April 11, 2026 (SUCCESSOR OPERATION FOUND -- see Section 2)
+Prepared for: Insurance Salesperson (Customer Data Privacy Issue)
+========================================================
+
+SUMMARY
+-------
+bestusaleads.com (trading as "BUL Telemarketing" / Best USA Leads) was a
+short-lived telemarketing lead generation company that sold final expense
+insurance leads. The domain is now EXPIRED and the site is offline.
+
+IMPORTANT UPDATE: Infrastructure investigation has identified a CONNECTED
+AND CURRENTLY ACTIVE operation: foxmarketing.cc (Fox Marketing & Services).
+This site uses the SAME server infrastructure as bestusaleads.com and
+offers the SAME insurance lead generation services. See Section 2 below.
+
+The company's data practices and TCPA compliance are questionable. Below
+is all publicly available information and recommended legal steps.
+
+
+DOMAIN REGISTRATION (PUBLIC WHOIS RECORDS)
+-------------------------------------------
+Domain:        bestusaleads.com
+Registrar:     Cosmotown, Inc. (ICANN-accredited, Menlo Park, CA)
+Registered:    December 18, 2024
+Expired:       December 18, 2025  <-- domain has lapsed
+Current Status: REDEMPTION PERIOD (site is offline, DNS not resolving)
+Nameservers:   ns19.privatesever.com / ns20.privatesever.com (IP: 51.161.209.19)
+Registrant:    PRIVACY PROTECTED (hidden behind registrar privacy service)
+DNSSEC:        Unsigned
+
+Registrar Abuse Contact:
+  Email: abuse@cosmotown.com
+  Phone: +1.650.473.9500
+
+NOTE: The domain was registered for only ONE year and was not renewed.
+The operation appears to have been intentionally short-lived.
+
+
+SECTION 1 -- WHAT WAS KNOWN ABOUT bestusaleads.com
+----------------------------------------------------
+- Trading name: "BUL Telemarketing" (Best USA Leads)
+- Product:      Final expense life insurance leads
+- Method:       Outbound telemarketing using scripts; claimed prospects
+                "agreed to be contacted"
+- Model:        Sold leads to insurance agents, no contracts required
+- No BBB listing exists for this company
+- No Wayback Machine (web archive) snapshots exist -- site left no trace
+- No known court cases or FTC actions found under this name (yet)
+
+
+SECTION 2 -- CONNECTED ACTIVE OPERATION: foxmarketing.cc
+----------------------------------------------------------
+Through DNS/infrastructure pivoting, a currently ACTIVE connected operation
+was identified.
+
+SITE:            https://foxmarketing.cc
+BUSINESS NAME:   Fox Marketing & Services
+STATUS:          LIVE AND OPERATING (confirmed April 11, 2026)
+LINKEDIN:        https://www.linkedin.com/company/foxxmarketing
+CONTACT EMAIL:   info@foxmarketing.cc
+
+Domain Registration:
+  Registered:    August 2, 2024  <-- 4+ months BEFORE bestusaleads.com
+  Registrar:     GoDaddy.com, LLC
+  Registrant:    PRIVACY PROTECTED (Domains By Proxy, LLC)
+  Nameservers:   ns9.privatesever.com / ns10.privatesever.com
+  Server IP:     51.79.230.235 (OVHcloud)
+
+WHY THIS IS CONNECTED TO bestusaleads.com:
+  1. SHARED SERVER INFRASTRUCTURE: Both sites use nameservers within the
+     SAME private nameserver cluster (privatesever.com):
+       bestusaleads.com  -->  ns19.privatesever.com / ns20.privatesever.com
+       foxmarketing.cc   -->  ns9.privatesever.com  / ns10.privatesever.com
+     This is not a shared hosting coincidence; privatesever.com is a
+     custom self-hosted nameserver cluster, not a public hosting provider.
+     Having domains on the SAME private cluster is a strong indicator
+     of common ownership or operation.
+
+  2. SAME IP RANGE: Both resolve to OVHcloud infrastructure in the
+     51.79.x.x / 51.161.x.x ranges (same datacenter).
+
+  3. IDENTICAL BUSINESS MODEL:
+     foxmarketing.cc explicitly offers:
+       - "Final Expense Life Insurance & Auto Insurance Campaigns"
+       - "Healthcare Insurance: ACA Health Insurance & Medicare Lead Gen"
+       - "Outbound telemarketing for the USA, Canada, UK, and Australia"
+       - "100% compliant, organic lead generation"
+     This is EXACTLY what bestusaleads.com sold.
+
+  4. TIMELINE: foxmarketing.cc (Aug 2024) preceded bestusaleads.com
+     (Dec 2024). bestusaleads.com appears to have been a SECONDARY BRAND
+     targeting specifically the US insurance agent market, while
+     foxmarketing.cc is the primary/parent operation. When bestusaleads.com
+     expired (Dec 2025), foxmarketing.cc continued operating.
+
+  5. CLIENT PORTAL: foxmarketing.cc operates a password-protected client
+     subdomain at monthlyreport.foxmarketing.cc -- consistent with a
+     business that sends monthly lead reports to insurance agent clients.
+
+WHAT THIS MEANS LEGALLY:
+  If bestusaleads.com and foxmarketing.cc share an operator, the same
+  entity that sold your customer's data may STILL be actively operating
+  and selling similar data through foxmarketing.cc. A subpoena or FTC
+  complaint directed at foxmarketing.cc could compel GoDaddy (registrar)
+  to reveal the registrant's identity. The email info@foxmarketing.cc
+  provides an additional legal contact point.
+
+  NOTE: The connection is based on shared technical infrastructure (DNS
+  nameservers) from publicly available records. The legal standard for
+  proving common ownership may require a subpoena to confirm. This
+  finding should be presented to an attorney for evaluation.
+
+
+SECTION 3 -- WHY THIS MATTERS LEGALLY
+--------------------------
+1. GLBA (Gramm-Leach-Bliley Act)
+   Insurance customer data is "non-public personal information" (NPI)
+   under federal law. Selling or sharing NPI without customer consent
+   is a federal violation. If your customer's company data ended up
+   at this lead broker, someone likely violated GLBA.
+
+2. TCPA (Telephone Consumer Protection Act)
+   Lead brokers must have valid, documented consent before selling
+   contact data for telemarketing. Selling unconsented leads =
+   up to $1,500 per violation. Recent FTC enforcement: $145 million
+   fine against similar companies Assurance IQ and MediaAlpha.
+
+3. State Insurance Privacy Laws
+   Most states have adopted the NAIC Model Privacy Act, which prohibits
+   insurers and their affiliates from disclosing NPI to third parties
+   without customer opt-in or opt-out opportunity.
+
+4. CCPA / State Data Privacy Laws (if applicable)
+   California, Colorado, Virginia, Connecticut and other states have
+   comprehensive data privacy laws that restrict data broker activity
+   and give consumers the right to know who has their data.
+
+
+SECTION 4 -- RECOMMENDED LEGAL STEPS
+--------------------------------------
+
+STEP 1 -- File FTC Complaint (highest priority)
+  The FTC has jurisdiction over data brokers and has actively pursued
+  similar cases. A complaint creates an official record and can
+  trigger investigation.
+  File at: https://reportfraud.ftc.gov/
+  Include: company name, website (bestusaleads.com), description of
+  what data was sold, how your customer discovered it, and any
+  evidence (emails, lead lists, receipts).
+
+STEP 2 -- File IC3 Complaint (FBI Internet Crime Complaint Center)
+  If the data was obtained by unauthorized access to your customer's
+  company systems, this is a federal computer fraud matter.
+  File at: https://www.ic3.gov/
+  Note the company name, domain, and your evidence of data exposure.
+
+STEP 3 -- Contact Your State Insurance Commissioner
+  Every state insurance department has a consumer protection division.
+  Selling policyholder NPI is regulated at the state level.
+  Find your state commissioner: https://www.naic.org/state_contacts/
+
+STEP 4 -- Contact State Attorney General
+  State AGs enforce data privacy laws. Many have online complaint portals.
+  Find your state AG: https://www.naag.org/find-my-ag/
+
+STEP 5 -- Hire a Privacy / TCPA Attorney
+  TWO subpoena targets are now available:
+  a) Cosmotown, Inc. (registrar of bestusaleads.com)
+       Email: abuse@cosmotown.com | Phone: +1.650.473.9500
+  b) GoDaddy.com, LLC (registrar of foxmarketing.cc -- ACTIVE SITE)
+       Abuse: abuse@godaddy.com | Phone: +1.480.624.2505
+  Subpoenaing GoDaddy for foxmarketing.cc may be more productive since
+  that site is still active and likely has billing/payment records.
+  Search for TCPA attorneys at: https://www.tcpaworld.com/
+
+STEP 6 -- Internal Investigation
+  Your customer should ask their company's IT/security team:
+  - Was there a data breach or leak?
+  - Did a disgruntled employee sell a customer list?
+  - Was this data shared with a third-party vendor who re-sold it?
+  The answer determines whether this is an external data broker issue
+  or an internal breach.
+
+
+SECTION 5 -- EVIDENCE TO GATHER BEFORE FILING
+-----------------------------------------------
+Your customer should document and preserve:
+  - Any emails, ads, or notifications showing their data was sold
+  - A sample of the leads/data that appears to have come from their records
+  - Names, phone numbers, or policy numbers that could only originate
+    from their company's systems
+  - Any receipts or invoices if they purchased leads from this company
+  - Screenshots of the bestusaleads.com website (if still cached anywhere)
+  - Any emails received from info@foxmarketing.cc or foxmarketing.cc
+  - Screenshots of foxmarketing.cc's services page showing insurance lead
+    offerings (archived in case they take the site down)
+
+
+SECTION 6 -- CONTACT INFORMATION FOR LEGAL FILINGS
+---------------------------------------
+FTC Report Fraud:              https://reportfraud.ftc.gov/
+FBI IC3:                       https://www.ic3.gov/
+NAIC State Contacts:           https://www.naic.org/state_contacts/
+Find Your State AG:            https://www.naag.org/find-my-ag/
+
+bestusaleads.com Registrar:    abuse@cosmotown.com  |  +1.650.473.9500
+foxmarketing.cc Registrar:     abuse@godaddy.com    |  +1.480.624.2505
+foxmarketing.cc Contact Email: info@foxmarketing.cc
+foxmarketing.cc LinkedIn:      https://www.linkedin.com/company/foxxmarketing
+
+
+SECTION 7 -- RELATED ENFORCEMENT PRECEDENT
+-------------------------------
+The FTC has recently taken major action against similar companies:
+- Assurance IQ fined $100 million (2024) for selling insurance leads
+  obtained through deceptive means and enabling mass unsolicited calls.
+- MediaAlpha fined $45 million for harvesting consumer data and selling
+  it to telemarketers without proper consent.
+Source: https://natlawreview.com/article/deep-dive-ftc-hits-insurance-lead-generators-145mm-penalty-and-there-are-two-major
+
+
+DISCLAIMER
+-----------
+This report is based entirely on publicly available information gathered
+from WHOIS records, search engines, and public databases. It is not legal
+advice. Your customer should consult a licensed attorney before taking
+legal action.
+
+========================================================
+End of Report

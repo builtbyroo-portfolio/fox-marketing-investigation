@@ -1,0 +1,143 @@
+
+digraph OperatorNetwork {
+    graph [
+        label="BUL Telemarketing / foxmarketing.cc — Operator Network\nInvestigated: 2026-04-11",
+        labelloc=t, fontsize=18, fontname="Helvetica-Bold",
+        bgcolor="#1a1a2e", rankdir=LR, splines=polyline,
+        pad=0.8, nodesep=0.6, ranksep=1.2
+    ]
+    node [fontname="Helvetica", fontsize=11, style=filled, shape=box, margin="0.2,0.1"]
+    edge [fontname="Helvetica", fontsize=9, color="#aaaaaa", fontcolor="#dddddd"]
+
+    // ── LEGEND (invisible cluster for layout help) ──────────────────────────
+    // Colour key:
+    //   Red/salmon    = Active telemarketing websites
+    //   Orange        = Owner's infrastructure / companies
+    //   Gold/yellow   = Server IPs
+    //   Light-blue    = Emails
+    //   Purple/violet = Social / usernames
+    //   Green         = Physical identity (address, phone)
+    //   Grey          = Third-party platforms/services
+
+    // ── CORE TELEMARKETING SITES ────────────────────────────────────────────
+    node [fillcolor="#c0392b", fontcolor="white", shape=house]
+    foxmarketing   [label="foxmarketing.cc\nACTIVE — Aug 2024–present\nRegistrar: GoDaddy"]
+    bestusaleads   [label="bestusaleads.com\nLEGACY — ~2013–present\nRegistrar: (Spaceship)"]
+
+    // ── OPERATOR'S OWN COMPANIES ────────────────────────────────────────────
+    node [fillcolor="#e67e22", fontcolor="white", shape=box]
+    pvtdomain      [label="pvtdomain.com\n'Domain Registration &\nWeb Hosting Pakistan'\nLahore, Pakistan"]
+    privatesever   [label="privatesever.com\nNameserver Infrastructure\nAdmin: sales@privatesever.com"]
+    infiniteetech  [label="infiniteetech.com\n'AI-Driven IT Solutions'\nDeveloper of foxmarketing.cc\nFounded 2022"]
+    fmservice      [label="FM Service\n(Parent company per LinkedIn)\nKarachi, Sindh, Pakistan"]
+
+    // ── SERVER IPs ──────────────────────────────────────────────────────────
+    node [fillcolor="#f1c40f", fontcolor="#1a1a2e", shape=ellipse]
+    ip1  [label="51.79.230.235\nOVHcloud\nfoxmarketing.cc server\nPTR: cp.pvtdomain.com"]
+    ip2  [label="51.161.209.19\nOVHcloud\nbestusaleads.com server\nPTR: dl.pvtdomain.com"]
+    ip3  [label="51.161.209.34\nOVHcloud\nwin.pvtdomain.com\n(Windows Server)"]
+    ip4  [label="144.217.76.53\nOVHcloud\npvtdomain NS backup"]
+
+    // ── NAMESERVERS ─────────────────────────────────────────────────────────
+    node [fillcolor="#d35400", fontcolor="white", shape=diamond]
+    ns1  [label="NS9 / NS10\n.privatesever.com\n(foxmarketing.cc NS)"]
+    ns2  [label="NS19 / NS20\n.privatesever.com\n(infiniteetech.com NS)"]
+    ns3  [label="NS19 / NS20\n.pvtdomain.com\n(pvtdomain.com NS)"]
+
+    // ── EMAILS ──────────────────────────────────────────────────────────────
+    node [fillcolor="#2980b9", fontcolor="white", shape=note]
+    email1  [label="info@foxmarketing.cc\ncareers@foxmarketing.cc"]
+    email2  [label="info@bestusaleads.com\nhr@ / jobs@bestusaleads.com"]
+    email3  [label="sales@pvtdomain.com"]
+    email4  [label="sales@privatesever.com\n✓ archive.org account"]
+
+    // ── PHYSICAL IDENTITY ───────────────────────────────────────────────────
+    node [fillcolor="#27ae60", fontcolor="white", shape=box3d]
+    address [label="PL-20 Siddiq Trade Center\nGulberg III, Lahore, Pakistan\n\n+92 42 35781666 (Lahore landline)\n+92 312 4188424 (cell)\n+92 336 4475528 (cell)\n+92 347 0592035 (bestusaleads mobile)"]
+    karachi [label="Karachi, Sindh 75950, PK\n(LinkedIn HQ)\nFounded 2018, Partnership\n11-50 employees"]
+    voip    [label="+1 314-834-4425\n+1 314-763-3511\nSt. Louis MO VoIP numbers\nUsed to front US operation"]
+
+    // ── SOCIAL / USERNAMES ──────────────────────────────────────────────────
+    node [fillcolor="#8e44ad", fontcolor="white", shape=oval]
+    myteka    [label="Username: myteka\nWordPress slug (pvtdomain KB)\nDisplay: 'Domain Hoster'"]
+    telegram  [label="Telegram: @myteka\n✓ Active"]
+    facebook  [label="Facebook:\nfacebook.com/foxmarketing.fm\nProfile ID: 61555376012887"]
+    instagram [label="Instagram: @foxmarketing.fm\n4 posts — Eid Mubarak posts\n(confirms Islamic / Pakistan)"]
+    linkedin  [label="LinkedIn:\ncompany/foxxmarketing\n98 followers"]
+    winshost  [label="Gravatar: 'winshost'\n(linked to myteka WP email)\nAlternate username"]
+
+    // ── THIRD-PARTY PLATFORMS / SERVICES ────────────────────────────────────
+    node [fillcolor="#555555", fontcolor="#dddddd", shape=box]
+    godaddy    [label="GoDaddy.com\nRegistrar for:\nfoxmarketing.cc\ninfiniteetech.com"]
+    spaceship  [label="Spaceship Inc.\nRegistrar for:\npvtdomain.com\nprivatesever.com"]
+    ovh        [label="OVHcloud (AS16276)\nServer hosting\n3+ VPS instances"]
+    orderbox   [label="OrderBox / SRS Portal\npvt.partnersite.srsportal.com\npvtdomain = registered reseller"]
+    letsencrypt [label="Let's Encrypt\nSSL: *.foxmarketing.cc\nIssued Apr 2026"]
+
+    // ── EDGES ────────────────────────────────────────────────────────────────
+
+    // Telemarketing sites → NS
+    foxmarketing  -> ns1         [label="uses NS", color="#c0392b"]
+    bestusaleads  -> ns1         [label="uses NS", color="#c0392b", style=dashed]
+
+    // NS infrastructure under privatesever
+    ns1  -> privatesever  [label="hosted by", color="#d35400"]
+    ns2  -> privatesever  [label="hosted by", color="#d35400"]
+    ns3  -> pvtdomain     [label="hosted by", color="#d35400"]
+
+    // infiniteetech uses SAME NS (key link)
+    infiniteetech -> ns2  [label="⚠ SAME NS\nas foxmarketing", color="#ff6b6b", penwidth=2.5, fontcolor="#ff6b6b"]
+
+    // infiniteetech → foxmarketing (developer)
+    infiniteetech -> foxmarketing [label="developed", color="#ff9f43", penwidth=2, style=dashed]
+
+    // Sites → IPs
+    foxmarketing  -> ip1  [label="resolves to", color="#f1c40f"]
+    bestusaleads  -> ip2  [label="resolves to", color="#f1c40f"]
+    pvtdomain     -> ip2  [label="hosted on\n(cpanel/ns)", color="#f1c40f"]
+    pvtdomain     -> ip1  [label="cp.pvtdomain.com\n(cross-link!)", color="#ff6b6b", penwidth=2]
+
+    // pvtdomain → backup NS on OVH
+    pvtdomain     -> ip4  [label="NS backup", color="#f1c40f", style=dashed]
+    pvtdomain     -> ip3  [label="win server", color="#f1c40f", style=dashed]
+
+    // Parent company
+    fmservice -> foxmarketing [label="parent of\n(per LinkedIn)", color="#e67e22", penwidth=2]
+    fmservice -> karachi      [label="HQ", color="#27ae60"]
+
+    // pvtdomain → physical address
+    pvtdomain -> address  [label="physical office", color="#27ae60", penwidth=2.5]
+
+    // foxmarketing → address (same operator)
+    foxmarketing -> address [label="operator based at", color="#27ae60", style=dashed]
+
+    // bestusaleads US VoIP
+    bestusaleads -> voip  [label="fronted calls\nthrough (2021+)", color="#27ae60"]
+
+    // Emails
+    foxmarketing  -> email1  [label="contact emails", color="#2980b9"]
+    bestusaleads  -> email2  [label="contact emails", color="#2980b9"]
+    pvtdomain     -> email3  [label="admin email", color="#2980b9"]
+    privatesever  -> email4  [label="SOA contact", color="#2980b9"]
+
+    // Username myteka
+    pvtdomain  -> myteka   [label="WordPress admin\nkb.pvtdomain.com", color="#8e44ad", penwidth=2]
+    myteka     -> telegram [label="confirmed", color="#8e44ad"]
+    myteka     -> winshost [label="Gravatar alias", color="#8e44ad", style=dashed]
+    foxmarketing -> facebook  [label="linked in source", color="#8e44ad"]
+    foxmarketing -> instagram [label="linked in source", color="#8e44ad"]
+    foxmarketing -> linkedin  [label="company page", color="#8e44ad"]
+
+    // Registrars
+    foxmarketing  -> godaddy   [label="registered", color="#555555", style=dotted]
+    infiniteetech -> godaddy   [label="registered", color="#555555", style=dotted]
+    pvtdomain     -> spaceship [label="registered", color="#555555", style=dotted]
+    privatesever  -> spaceship [label="registered", color="#555555", style=dotted]
+
+    // Hosting / services
+    ip1 -> ovh  [label="hosted", color="#555555", style=dotted]
+    ip2 -> ovh  [label="hosted", color="#555555", style=dotted]
+    ip3 -> ovh  [label="hosted", color="#555555", style=dotted]
+    pvtdomain -> orderbox   [label="reseller partner\n(dp.pvtdomain.com)", color="#555555", style=dotted]
+    foxmarketing -> letsencrypt [label="SSL cert", color="#555555", style=dotted]
+}

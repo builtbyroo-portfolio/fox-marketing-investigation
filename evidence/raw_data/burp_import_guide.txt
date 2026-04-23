@@ -1,0 +1,4 @@
+BURP SUITE IMPORT GUIDE
+========================
+Method A: Burp → Project options → Scope → Load → select scope.json
+Method B: Burp → Target → Scope → Include → paste from target_list.txt

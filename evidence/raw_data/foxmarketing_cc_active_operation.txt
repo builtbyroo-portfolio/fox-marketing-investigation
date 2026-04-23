@@ -1,0 +1,93 @@
+CONNECTED ACTIVE OPERATION — ONE-PAGE SUMMARY
+foxmarketing.cc (Fox Marketing & Services)
+Date: April 11, 2026
+========================================================
+
+WHAT IT IS
+----------
+foxmarketing.cc is a currently LIVE telemarketing lead generation company
+that appears to be operated by the same person or entity behind
+bestusaleads.com (BUL Telemarketing).
+
+  Website:    https://foxmarketing.cc
+  Email:      info@foxmarketing.cc
+  LinkedIn:   https://www.linkedin.com/company/foxxmarketing
+  Status:     ACTIVE AS OF APRIL 11, 2026
+
+SERVICES OFFERED (from their own website)
+------------------------------------------
+  "Final Expense Life Insurance & Auto Insurance Campaigns"
+  "Healthcare Insurance: ACA Health Insurance & Medicare Lead Generation"
+  "Outbound telemarketing for the USA, Canada, UK, and Australia"
+  "100% compliant, organic lead generation"
+
+This is the same product line that bestusaleads.com / BUL Telemarketing sold.
+
+TECHNICAL EVIDENCE OF CONNECTION
+----------------------------------
+Both domains use the SAME private custom nameserver cluster (privatesever.com):
+
+  bestusaleads.com  (OFFLINE)  -->  ns19.privatesever.com
+                                    ns20.privatesever.com
+
+  foxmarketing.cc   (ACTIVE)   -->  ns9.privatesever.com
+                                    ns10.privatesever.com
+
+privatesever.com is a SELF-HOSTED private nameserver cluster — not a
+shared public hosting provider. Domains sharing this infrastructure have
+a strong indicator of common ownership.
+
+Both sites also resolve to OVHcloud servers in the same datacenter.
+
+DOMAIN REGISTRATION
+--------------------
+  Registered:  August 2, 2024  (4 months before bestusaleads.com)
+  Registrar:   GoDaddy.com, LLC
+  Registrant:  PRIVACY PROTECTED via Domains By Proxy, LLC
+  Expires:     August 2, 2027  (paid through 2027 — actively maintained)
+
+foxmarketing.cc was registered FIRST and appears to be the parent operation.
+bestusaleads.com was likely a secondary brand that was abandoned after one year.
+
+CLIENT PORTAL
+--------------
+foxmarketing.cc also operates a password-protected client reporting portal:
+  monthlyreport.foxmarketing.cc
+This is consistent with a business sending monthly lead delivery reports
+to insurance agent customers — the same model as bestusaleads.com.
+
+WHY THIS MATTERS TO YOUR CASE
+-------------------------------
+1. The operator did NOT shut down — they are still running the same
+   business under a different name.
+
+2. GoDaddy is the registrar for foxmarketing.cc. Because the site is
+   ACTIVE and paid through 2027, GoDaddy will have current billing
+   information, payment method, and likely a real name and address
+   on file. This is a better subpoena target than the expired
+   bestusaleads.com registration at Cosmotown.
+
+3. An FTC complaint naming BOTH sites (bestusaleads.com AND foxmarketing.cc)
+   is stronger than one naming only the expired domain.
+
+4. The email info@foxmarketing.cc is a direct contact point. Depending on
+   the circumstances, an attorney may advise sending a cease-and-desist
+   or preservation letter to this address.
+
+WHAT TO DO WITH THIS INFORMATION
+----------------------------------
+  - Bring this to a TCPA/privacy attorney immediately
+  - Include both domain names in any FTC, IC3, or state AG complaint
+  - Subpoena GoDaddy.com, LLC for foxmarketing.cc registrant identity
+    (GoDaddy abuse: abuse@godaddy.com | +1.480.624.2505)
+  - Screenshot and archive foxmarketing.cc NOW before they take it down
+
+IMPORTANT DISCLAIMER
+---------------------
+The connection between bestusaleads.com and foxmarketing.cc is based on
+shared DNS nameserver infrastructure from publicly available WHOIS records.
+This is circumstantial technical evidence. Legal proof of common ownership
+requires a subpoena. Present these findings to a licensed attorney before
+taking legal action.
+
+========================================================

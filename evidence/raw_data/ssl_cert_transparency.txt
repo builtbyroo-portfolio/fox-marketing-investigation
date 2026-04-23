@@ -1,0 +1,148 @@
+===== SSL CERT: foxmarketing.cc (look for SAN / alt names) =====
+        Issuer: C=US, O=Let's Encrypt, CN=R12
+        Validity
+            Not Before: Apr  5 17:14:34 2026 GMT
+            Not After : Jul  4 17:14:33 2026 GMT
+        Subject: CN=*.foxmarketing.cc
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:c7:1f:bf:75:1f:1f:15:b9:93:ae:01:a8:72:7c:
+--
+            X509v3 Subject Alternative Name: 
+                DNS:*.foxmarketing.cc, DNS:foxmarketing.cc
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+
+===== SSL CERT: monthlyreport.foxmarketing.cc =====
+        Issuer: C=US, O=Let's Encrypt, CN=R12
+        Validity
+            Not Before: Feb 19 17:14:18 2026 GMT
+            Not After : May 20 17:14:17 2026 GMT
+        Subject: CN=monthlyreport.foxmarketing.cc
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:ba:71:a1:f6:90:5d:6f:ab:be:cb:3e:9e:11:b0:
+--
+            X509v3 Subject Alternative Name: 
+                DNS:monthlyreport.foxmarketing.cc, DNS:www.monthlyreport.foxmarketing.cc
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+
+===== SSL CERT: pvtdomain.com =====
+        Issuer: C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36
+        Validity
+            Not Before: Jan  6 00:00:00 2026 GMT
+            Not After : Jan  6 23:59:59 2027 GMT
+        Subject: CN=cp.br.bluehost.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:a1:77:d7:3c:b7:e7:a9:e5:44:15:15:7f:f0:14:
+--
+            X509v3 Subject Alternative Name: 
+                DNS:cp.br.bluehost.com, DNS:www.cp.br.bluehost.com
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 60:4C:9A:AF:7A:7F:77:5F:01:D4:06:FC:92:0D:C8:99:
+
+===== SSL CERT RAW: foxmarketing.cc (full cert for domains) =====
+                DNS:*.foxmarketing.cc, DNS:foxmarketing.cc
+
+===== crt.sh certificate transparency: foxmarketing.cc =====
+*.foxmarketing.cc
+cpanel.foxmarketing.cc
+cpcalendars.foxmarketing.cc
+cpcontacts.foxmarketing.cc
+foxmarketing.cc
+mail.foxmarketing.cc
+monthlyreport.foxmarketing.cc
+webdisk.foxmarketing.cc
+webmail.foxmarketing.cc
+www.foxmarketing.cc
+www.monthlyreport.foxmarketing.cc
+
+===== crt.sh certificate transparency: pvtdomain.com =====
+*.pvtdomain.com
+autoconfig.dl.pvtdomain.com
+autodiscover.dl.pvtdomain.com
+cb.pvtdomain.com
+cc.pvtdomain.com
+cp.pvtdomain.com
+cpanel.dl.pvtdomain.com
+cpcalendars.dl.pvtdomain.com
+cpcontacts.dl.pvtdomain.com
+dl.pvtdomain.com
+dp.pvtdomain.com
+ipv6.dl.pvtdomain.com
+kb.pvtdomain.com
+mail.dl.pvtdomain.com
+mail.pvtdomain.com
+partner.pvtdomain.com
+pvtdomain.com
+pvtdomain.com.185-177-125-110.cpanel.site
+webdisk.dl.pvtdomain.com
+webmail.dl.pvtdomain.com
+whm.dl.pvtdomain.com
+who.pvtdomain.com
+win.pvtdomain.com
+wp.pvtdomain.com
+www.dl.pvtdomain.com
+www.dp.pvtdomain.com
+www.kb.pvtdomain.com
+www.partner.pvtdomain.com
+www.pvtdomain.com
+www.pvtdomain.com.185-177-125-110.cpanel.site
+www.who.pvtdomain.com
+
+===== crt.sh certificate transparency: privatesever.com =====
+*.privatesever.com
+autoconfig.cp.privatesever.com
+autodiscover.cp.privatesever.com
+cp.privatesever.com
+cpanel.cp.privatesever.com
+cpanel.dl.privatesever.com
+cpcalendars.cp.privatesever.com
+cpcalendars.dl.privatesever.com
+cpcontacts.cp.privatesever.com
+cpcontacts.dl.privatesever.com
+da.privatesever.com
+dl.privatesever.com
+dv.privatesever.com
+ipv6.cp.privatesever.com
+mail.cp.privatesever.com
+mail.dl.privatesever.com
+mail.privatesever.com
+mm.privatesever.com
+op.privatesever.com
+ov.privatesever.com
+own.privatesever.com
+privatesever.com
+sheet.privatesever.com
+ss.privatesever.com
+vpsum.privatesever.com
+webdisk.cp.privatesever.com
+webmail.cp.privatesever.com
+webmail.dl.privatesever.com
+whm.cp.privatesever.com
+whm.dl.privatesever.com
+who.privatesever.com
+whw.privatesever.com
+win.privatesever.com
+wp.privatesever.com
+www.cp.privatesever.com
+www.dl.privatesever.com
+www.privatesever.com
+www.sheet.privatesever.com
+www.who.privatesever.com
+www.win.privatesever.com
+www.wp.privatesever.com

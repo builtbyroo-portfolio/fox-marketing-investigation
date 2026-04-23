@@ -1,0 +1,477 @@
+===== FULL PAGE SCRAPE: foxmarketing.cc =====
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fox Marketing & Services | Global Lead Generation</title>
+    <meta name="description"
+        content="Professional marketing and service agency specializing in Lead Generation, Telemarketing, Social Media, and Digital Marketing. Serving USA, Canada, UK, and Australia.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="./images/logo.png" alt="Fox Icon" class="logo-icon-img">
+                <span class="logo-text">Fox <span class="highlight">Marketing</span></span>
+            </a>
+
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href=".#home">Home</a></li>
+                    <li><a href=".#about">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#services" class="dropdown-toggle">Services <i class="fa-solid fa-chevron-down ms-1"
+                                style="font-size: 0.8em;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="telemarketing">Telemarketing</a></li>
+                            <li><a href="support-staffing">Support & Staffing</a></li>
+                            <li><a href="social-media">Social Media Marketing</a></li>
+                            <li><a href="digital-marketing">Digital Marketing</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="why-choose-us">Why Choose Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Get a Proposal</a>
+                <button class="mobile-menu-btn" aria-label="Toggle Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-nav">
+            <ul class="mobile-nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#services" class="dropdown-toggle">Services <i class="fa-solid fa-chevron-down ms-1"
+                            style="font-size: 0.8em;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="telemarketing">Telemarketing</a></li>
+                        <li><a href="support-staffing">Support & Staffing</a></li>
+                        <li><a href="social-media">Social Media Marketing</a></li>
+                        <li><a href="digital-marketing">Digital Marketing</a></li>
+                    </ul>
+                </li>
+                <li><a href="why-choose-us">Why Choose Us</a></li>
+                <li><a href="#contact" class="btn btn-primary w-full text-center mt-4">Get a Proposal</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="hero-bg-elements">
+                <div class="glow-orb primary"></div>
+                <div class="glow-orb secondary"></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content animate-on-scroll fade-up">
+                    <div class="badge">
+                        <span class="badge-dot"></span>
+                        Trusted Global Marketing Agency
+                    </div>
+                    <h1 class="hero-title">
+                        Ignite Your Business Growth With <span class="text-gradient">High-Quality Leads</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Fox Marketing & Services delivers 100% compliant, organic lead generation and targeted
+                        telemarketing solutions across the USA, Canada, UK, and Australia.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#services" class="btn btn-primary btn-lg">Explore Our Services <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline btn-lg">Book a Consultation</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Compliance</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Global Markets</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">Top</span>
+                            <span class="stat-label">Insurance Focus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual animate-on-scroll fade-left">
+                    <div class="glass-card main-visual-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-chart-line text-primary"></i>
+                            <span>Campaign Performance</span>
+                        </div>
+                        <div class="chart-mockup">
+                            <div class="bar-group">
+                                <div class="bar" style="height: 40%"></div>
+                                <span class="bar-label">Q1</span>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar" style="height: 60%"></div>
+                                <span class="bar-label">Q2</span>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar" style="height: 85%"></div>
+                                <span class="bar-label">Q3</span>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar highlight-bar" style="height: 100%"></div>
+                                <span class="bar-label">Q4</span>
+                            </div>
+                        </div>
+                        <div class="growth-metric">
+                            <i class="fa-solid fa-arrow-trend-up"></i> +245% Lead Volume
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clients/Markets Marquee -->
+        <section class="markets-banner">
+            <div class="container">
+                <p class="text-center text-muted mb-4">SERVING CLIENTS GLOBALLY ACROSS TOP MARKETS</p>
+                <div class="markets-grid">
+                    <div class="market-item"><i class="fa-solid fa-flag-usa"></i> USA</div>
+                    <div class="market-item"><i class="fa-brands fa-canadian-maple-leaf"></i> Canada</div>
+                    <div class="market-item"><i class="fa-solid fa-chess-rook"></i> United Kingdom</div>
+                    <div class="market-item"><i class="fa-solid fa-earth-oceania"></i> Australia</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding bg-alt">
+            <div class="container about-container">
+                <div class="about-visual animate-on-scroll fade-right">
+                    <div class="image-grid">
+                        <div class="img-wrapper block-1">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Professional Office">
+                        </div>
+                        <div class="img-wrapper block-2">
+                            <img src="./images/customer_service_team.png" alt="Customer Service Team">
+                        </div>
+                        <div class="experience-badge">
+                            <span class="number">Dedicated</span>
+                            <span class="text">Specialized Teams</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content animate-on-scroll fade-left">
+                    <h2 class="section-title">Who We Are</h2>
+                    <h3 class="section-subtitle">Driving Real Results Through <span class="text-primary">Targeted
+                            Action</span></h3>
+                    <p class="mb-4">
+                        Fox Marketing & Services is a premier marketing and service agency dedicated to scaling
+                        businesses in competitive environments. While we maintain a deep specialization in the Insurance
+                        industry, our proven methodologies drive success across various sectors.
+                    </p>
+                    <p class="mb-4">
+                        We don't just generate leads; we engineer growth pipelines. Whether you need a single campaign
+                        executed flawlessly or a dedicated offshore team managed entirely by us, we align with your
+                        specific scaling requirements.
+                    </p>
+
+                    <ul class="feature-list mt-4">
+                        <li>
+                            <i class="fa-solid fa-check-circle text-primary"></i>
+                            <strong class="feature-title">100% Organic Traffic</strong>
+                            <span class="feature-desc">Authentic engagement that converts.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-shield-halved text-primary"></i>
+                            <strong class="feature-title">Strict Compliance</strong>
+                            <span class="feature-desc">Adhering to all regional telemarketing regulations.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-users-gear text-primary"></i>
+                            <strong class="feature-title">Flexible Engagement</strong>
+                            <span class="feature-desc">Single campaigns to fully dedicated teams.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header text-center animate-on-scroll fade-up">
+                    <h2 class="section-title">Our Capabilities</h2>
+                    <h3 class="section-subtitle">Multi-Channel <span class="text-primary">Lead Generation</span></h3>
+                    <p class="mx-auto max-w-2xl text-muted">We maintain specialized, dedicated teams to generate
+                        high-quality leads and drive measurable ROI for your business across four core disciplines.</p>
+                </div>
+
+                <div class="services-grid mt-5">
+                    <!-- Service 1 -->
+                    <div class="service-card featured animate-on-scroll fade-up" style="transition-delay: 0.1s;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <h4 class="service-title">Telemarketing</h4>
+                        <span class="service-badge">Primary Focus</span>
+                        <p class="service-desc">Our core strength. We specialize in the Insurance industry, delivering
+                            highly trained agents who conduct professional, compliant outreach to generate qualified
+                            appointments and live transfers.</p>
+                        <a href="telemarketing" class="service-link">Learn More <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 2 (Replacing Lead Gen with Support & Staffing) -->
+                    <div class="service-card animate-on-scroll fade-up" style="transition-delay: 0.2s;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h4 class="service-title">Support & Staffing</h4>
+                        <p class="service-desc">Hire dedicated professionals. We provide comprehensive BPO support for
+                            your existing services, functioning as your fully-managed offshore support center.</p>
+                        <a href="support-staffing" class="service-link">Learn More <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card animate-on-scroll fade-up" style="transition-delay: 0.3s;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <h4 class="service-title">Social Media Marketing</h4>
+                        <p class="service-desc">Strategic brand positioning and community management across platforms.
+                            We build engaging campaigns that drive strictly 100% organic awareness and targeted traffic
+                            to your funnels.</p>
+                        <a href="social-media" class="service-link">Learn More <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card animate-on-scroll fade-up" style="transition-delay: 0.4s;">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h4 class="service-title">Digital Marketing</h4>
+                        <p class="service-desc">Comprehensive digital strategies including SEO, content marketing, and
+                            performance marketing to dominate your niche and ensure long-term visibility within your
+                            target markets.</p>
+                        <a href="digital-marketing" class="service-link">Learn More <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Snapshot -->
+        <section class="section-padding my-5"
+            style="border-top: 1px solid rgba(255, 255, 255, 0.05); border-bottom: 1px solid rgba(255, 255, 255, 0.05);">
+            <div class="container text-center animate-on-scroll fade-up">
+                <h2 class="section-title">The Fox Advantage</h2>
+                <h3 class="section-subtitle">Engineered for <span class="text-primary">Scale & Success</span></h3>
+                <p class="mx-auto max-w-2xl text-muted mb-5">Partner with a proven BPO and Marketing leader dedicated to
+                    compliant, high-quality organic growth. We leverage 7+ years of experience and modern AI tech.</p>
+
+                <a href="why-choose-us" class="btn btn-primary btn-lg shadow-glow">Discover Why Choose Us <i
+                        class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner section-padding text-center">
+            <div class="glow-orb primary center-orb"></div>
+            <div class="container relative z-10 animate-on-scroll fade-up">
+                <h2 class="display-title">Ready to scale efficiently?</h2>
+                <p class="lead-text mb-5 max-w-2xl mx-auto">Stop chasing poor quality leads. Partner with Fox Marketing
+                    & Services for dedicated teams and campaigns that actually convert.</p>
+                <a href="#contact" class="btn btn-primary btn-xl shadow-glow">Start Your Campaign Setup <i
+                        class="fa-solid fa-rocket ms-2"></i></a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding bg-alt">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll fade-right">
+                        <h2 class="section-title">Get in Touch</h2>
+                        <h3 class="section-subtitle">Let's Discuss <span class="text-primary">Your Requirements</span>
+                        </h3>
+                        <p class="text-muted mb-5">Whether you need immediate lead delivery, a specific campaign
+                            launched, or an entirely dedicated offshore team, our experts are ready to outline a
+                            strategy.</p>
+
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="method-details">
+                                    <span>Email Us</span>
+                                    <strong>info@foxmarketing.cc</strong>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="method-details">
+                                    <span>Call Us</span>
+                                    <strong>+1 (800) 123-4567</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper animate-on-scroll fade-left">
+                        <form id="leadForm" class="contact-form glass-card">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Work Email *</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@company.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+                                </div>
+                                <div class="form-group">
+                                    <label for="service">Interested Service *</label>
+                                    <select id="service" name="service" required>
+                                        <option value="" disabled selected>Select a Service</option>
+                                        <option value="telemarketing">Telemarketing (Insurance mostly)</option>
+                                        <option value="leads">Lead Purchasing</option>
+                                        <option value="dedicated-team">Hire Dedicated Team</option>
+                                        <option value="digital">Digital / Social Media</option>
+                                        <option value="support">Support & Staffing Service</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="message">Project Requirements *</label>
+                                <textarea id="message" name="message" rows="4" required
+                                    placeholder="Tell us about your target regions (USA/CA/UK/AUS), campaign goals, or team needs..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">Submit Inquiry <i
+                                    class="fa-solid fa-paper-plane ms-2"></i></button>
+                            <div class="form-status mt-3 text-center" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <img src="./images/logo.png" alt="Fox Icon" class="logo-icon-img">
+                        <span class="logo-text">Fox <span class="highlight">Marketing</span></span>
+                    </a>
+                    <p class="footer-desc mt-3">Specialized lead generation and telemarketing agency serving the USA,
+                        Canada, UK, and Australia. Focused on high-quality, 100% compliant organic growth.</p>
+                    <div class="social-links mt-4">
+                        <a href="https://www.linkedin.com/company/foxxmarketing" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/foxmarketing.fm" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/foxmarketing.fm" target="_blank" rel="noopener noreferrer"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul>
+                        <li><a href="telemarketing">Telemarketing</a></li>
+                        <li><a href="support-staffing">Support & Staffing</a></li>
+                        <li><a href="social-media">Social Media Marketing</a></li>
+                        <li><a href="digital-marketing">Digital Marketing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="why-choose-us">Why Choose Us</a></li>
+                        <li><a href="#">Compliance Standards</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Fox Marketing & Services. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-credits text-center mt-4 pb-4">
+                <p class="text-muted" style="font-size: 0.85rem;">Designed & Developed by <a
+                        href="https://infiniteetech.com/" target="_blank" rel="noopener noreferrer" class="text-primary"
+                        style="font-weight: 600;">InfiniteeTech</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
+===== cp.pvtdomain.com CONTENT =====
+<html><head><META HTTP-EQUIV="Cache-control" CONTENT="no-cache"><META HTTP-EQUIV="refresh" CONTENT="0;URL=/cgi-sys/defaultwebpage.cgi"></head><body></body></html>
+
+===== pvtdomain.com CONTENT =====
+
+===== privatesever.com CONTENT =====
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Name Servers for Domains</title>
+</head>
+
+<body>
+<p>&nbsp;</p>
+<h1 align="center">Your Best Web Hosting Services Provider</h1>
+</body>
+</html>
+
+===== WAYBACK MACHINE: foxmarketing.cc =====
+{"url": "foxmarketing.cc", "archived_snapshots": {}}
+===== WAYBACK MACHINE: bestusaleads.com =====
+{"url": "bestusaleads.com", "archived_snapshots": {}}
+===== WAYBACK MACHINE: pvtdomain.com =====
+{"url": "pvtdomain.com", "archived_snapshots": {}}

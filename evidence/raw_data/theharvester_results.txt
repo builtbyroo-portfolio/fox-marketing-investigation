@@ -1,0 +1,728 @@
+===== theHarvester: foxmarketing.cc =====
+Read proxies.yaml from /home/raze/.theHarvester/proxies.yaml
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 4.10.1                                             *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+
+[*] Target: foxmarketing.cc 
+
+Created default api-keys.yaml at /home/raze/.theHarvester/api-keys.yaml
+Failed to process bevigil search for word: 'foxmarketing.cc'
+Error Message: 
+[!] Missing API key for bevigil. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for Bitbucket. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process bufferoverun search for word: 'foxmarketing.cc'
+Error Message: 
+[!] Missing API key for bufferoverun. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to perform BuiltWith search for word: 'foxmarketing.cc'
+A Missing Key Error occurred in builtwith: 
+[!] Missing API key for BuiltWith. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process brave search for word: 'foxmarketing.cc'
+Error Message: 
+[!] Missing API key for Brave Search. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Censys API key is missing or invalid: 
+[!] Missing API key for Censys ID and/or Secret. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing key error occurred in criminalip: 
+[!] Missing API key for criminalip. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in dehashed: 
+[!] Missing API key for Dehashed. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for DNSDumpster. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in fullhunt: 
+[!] Missing API key for fullhunt. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Error initializing SearchGithubCode: 
+[!] Missing API key for Github. 
+A Missing Key error occurred in github-code: 
+[!] Missing API key for Github. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for HaveIBeenPwned. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter: 
+[!] Missing API key for Hunter. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter How: 
+[!] Missing API key for hunterhow. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in intelx: 
+[!] Missing API key for Intelx. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+[*] Mojeek: No API key found, using default scraping mode.
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Netlas: 
+[!] Missing API key for netlas. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Unexpected error occurred in Onyphe module: 
+[!] Missing API key for onyphe. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in PentestTools search: 
+[!] Missing API key for PentestTools. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in ProjectDiscovery: 
+[!] Missing API key for ProjectDiscovery. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in RocketReach: 
+[!] Missing API key for RocketReach. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for SecurityScorecard. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred Security Trails: 
+[!] Missing API key for Securitytrail. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Shodan search: 
+[!] Missing API key for Shodan. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Tomba: 
+[!] Missing API key for Tomba Key and/or Secret. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in venacus search: 
+[!] Missing API key for Venacus. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in virustotal search: 
+[!] Missing API key for virustotal. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in whoisxml search: 
+[!] Missing API key for whoisxml. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in zoomeye: 
+[!] Missing API key for zoomeye. 
+	Searching results.
+[*] Searching Certspotter. 
+[*] Searching Chaos. 
+[*] Searching Baidu. 
+[*] Searching CRTsh. 
+[*] Searching Duckduckgo. 
+Fofa API error: [-700] 账号无效
+Failed to parse Fofa response: 
+[!] Missing API key for Fofa API (Invalid credentials). 
+[*] Searching Fofa. 
+[*] Searching Hackertarget. 
+[*] Searching Gitlab. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+[*] Searching Hudsonrock. 
+[*] Searching Leaklookup. 
+LeakIX API requires authentication: "Incorrect API Key"
+[*] Searching Mojeek. 
+[*] Searching Leakix. 
+[*] Searching Otx. 
+[*] Searching Rapiddns. 
+[*] Searching Subdomaincenter. 
+[*] Searching Robtex. 
+[*] Searching Thc. 
+No response from ThreatCrowd API for: foxmarketing.cc
+[*] Searching Threatcrowd. 
+[*] Searching Subdomainfinderc99. 
+[*] Searching Urlscan. 
+[*] Windvane API key not found. Using limited unauthenticated access.
+[*] API unavailable, using fallback subdomain pattern search...
+[*] Found 3 subdomains using DNS fallback
+[*] Searching Windvane. 
+[*] Searching Yahoo. 
+[*] Searching Commoncrawl. 
+[*] Searching Waybackarchive. 
+
+[*] ASNS found: 1
+--------------------
+AS16276
+
+[*] Interesting Urls found: 3
+--------------------
+https://foxmarketing.cc/
+https://www.foxmarketing.cc/
+https://www.monthlyreport.foxmarketing.cc/
+
+[*] No LinkedIn users found.
+
+
+
+[*] LinkedIn Links found: 0
+---------------------
+
+[*] IPs found: 3
+-------------------
+144.217.76.53
+51.79.230.235
+
+[*] Emails found: 1
+----------------------
+careers@foxmarketing.cc
+
+[*] No people found.
+
+[*] Hosts found: 10
+---------------------
+*.foxmarketing.cc
+cpanel.foxmarketing.cc
+cpcalendars.foxmarketing.cc
+cpcontacts.foxmarketing.cc
+ftp.foxmarketing.cc
+mail.foxmarketing.cc
+monthlyreport.foxmarketing.cc
+monthlyreport.foxmarketing.cc:51.79.230.235
+webdisk.foxmarketing.cc
+webmail.foxmarketing.cc
+
+[*] Performing SecurityScorecard scan...
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+An exception has occurred in SecurityScorecard scanning: 
+[!] Missing API key for SecurityScorecard. 
+
+[*] Performing BuiltWith scan...
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for BuiltWith. 
+
+===== theHarvester: pvtdomain.com =====
+Read proxies.yaml from /home/raze/.theHarvester/proxies.yaml
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 4.10.1                                             *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+
+[*] Target: pvtdomain.com 
+
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process bevigil search for word: 'pvtdomain.com'
+Error Message: 
+[!] Missing API key for bevigil. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for Bitbucket. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process bufferoverun search for word: 'pvtdomain.com'
+Error Message: 
+[!] Missing API key for bufferoverun. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to perform BuiltWith search for word: 'pvtdomain.com'
+A Missing Key Error occurred in builtwith: 
+[!] Missing API key for BuiltWith. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process brave search for word: 'pvtdomain.com'
+Error Message: 
+[!] Missing API key for Brave Search. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Censys API key is missing or invalid: 
+[!] Missing API key for Censys ID and/or Secret. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing key error occurred in criminalip: 
+[!] Missing API key for criminalip. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in dehashed: 
+[!] Missing API key for Dehashed. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for DNSDumpster. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in fullhunt: 
+[!] Missing API key for fullhunt. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Error initializing SearchGithubCode: 
+[!] Missing API key for Github. 
+A Missing Key error occurred in github-code: 
+[!] Missing API key for Github. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for HaveIBeenPwned. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter: 
+[!] Missing API key for Hunter. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter How: 
+[!] Missing API key for hunterhow. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in intelx: 
+[!] Missing API key for Intelx. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+[*] Mojeek: No API key found, using default scraping mode.
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Netlas: 
+[!] Missing API key for netlas. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Unexpected error occurred in Onyphe module: 
+[!] Missing API key for onyphe. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in PentestTools search: 
+[!] Missing API key for PentestTools. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in ProjectDiscovery: 
+[!] Missing API key for ProjectDiscovery. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in RocketReach: 
+[!] Missing API key for RocketReach. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for SecurityScorecard. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred Security Trails: 
+[!] Missing API key for Securitytrail. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Shodan search: 
+[!] Missing API key for Shodan. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Tomba: 
+[!] Missing API key for Tomba Key and/or Secret. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in venacus search: 
+[!] Missing API key for Venacus. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in virustotal search: 
+[!] Missing API key for virustotal. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in whoisxml search: 
+[!] Missing API key for whoisxml. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in zoomeye: 
+[!] Missing API key for zoomeye. 
+	Searching results.
+[*] Searching Certspotter. 
+[*] Searching Baidu. 
+[*] Searching Chaos. 
+[*] Searching Duckduckgo. 
+[*] Searching CRTsh. 
+[*] Searching Fofa. 
+[*] Searching Hackertarget. 
+[*] Searching Gitlab. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+[*] Searching Hudsonrock. 
+[*] Searching Leaklookup. 
+LeakIX API requires authentication: "Incorrect API Key"
+[*] Searching Mojeek. 
+[*] Searching Leakix. 
+[*] Searching Rapiddns. 
+[*] Searching Robtex. 
+[*] Searching Commoncrawl. 
+[*] Searching Subdomainfinderc99. 
+[*] Searching Thc. 
+No response from ThreatCrowd API for: pvtdomain.com
+[*] Searching Threatcrowd. 
+[*] Searching Urlscan. 
+[*] Searching Otx. 
+[*] Windvane API key not found. Using limited unauthenticated access.
+[*] API unavailable, using fallback subdomain pattern search...
+[*] Found 3 subdomains using DNS fallback
+[*] Searching Windvane. 
+[*] Searching Yahoo. 
+[*] Searching Waybackarchive. 
+[*] Searching Subdomaincenter. 
+
+[*] ASNS found: 1
+--------------------
+AS24961
+
+[*] Interesting Urls found: 2
+--------------------
+https://cpanel.dp.pvtdomain.com/
+https://webmail.dp.pvtdomain.com/
+
+[*] No LinkedIn users found.
+
+
+
+[*] LinkedIn Links found: 0
+---------------------
+
+[*] IPs found: 5
+-------------------
+162.215.231.71
+209.99.17.23
+51.161.209.19
+89.163.146.221
+
+[*] No emails found.
+
+[*] No people found.
+
+[*] Hosts found: 45
+---------------------
+*.pvtdomain.com
+autoconfig.dl.pvtdomain.com
+autodiscover.dl.pvtdomain.com
+cb.pvtdomain.com
+cp.pvtdomain.com
+cp.pvtdomain.com:51.79.230.235
+cpanel.dl.pvtdomain.com
+cpanel.dp.pvtdomain.com
+cpcalendars.dl.pvtdomain.com
+cpcontacts.dl.pvtdomain.com
+dl.pvtdomain.com
+dl.pvtdomain.com:51.161.209.19
+dp.pvtdomain.com
+dp.pvtdomain.com:72.22.93.4
+dp.pvtdomain.com:cp.myorderbox.com
+dp.pvtdomain.com:cp.myorderbox.com.
+ftp.pvtdomain.com
+ipv6.dl.pvtdomain.com
+kb.pvtdomain.com
+kb.pvtdomain.com:51.161.209.19
+mail.dl.pvtdomain.com
+mail.dl.pvtdomain.com:51.161.209.19
+mail.pvtdomain.com
+mail.pvtdomain.com:pvtdomain.com
+mail.pvtdomain.com:pvtdomain.com.
+ns19.pvtdomain.com:185.177.125.110
+ns19.pvtdomain.com:212.8.242.107
+ns19.pvtdomain.com:51.161.209.19
+ns19.pvtdomain.com:64:ff9b::33a1:d113
+ns20.pvtdomain.com:185.177.125.110
+ns20.pvtdomain.com:212.8.242.108
+ns20.pvtdomain.com:51.161.209.19
+partner.pvtdomain.com
+partner.pvtdomain.com:162.215.231.72
+webdisk.dl.pvtdomain.com
+webmail.dl.pvtdomain.com
+webmail.dp.pvtdomain.com
+whm.dl.pvtdomain.com
+who.pvtdomain.com
+who.pvtdomain.com:185.177.125.110
+who.pvtdomain.com:212.8.242.106
+who.pvtdomain.com:51.161.209.19
+win.pvtdomain.com
+wp.pvtdomain.com
+wp.pvtdomain.com:45.14.135.55
+
+[*] Performing SecurityScorecard scan...
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+An exception has occurred in SecurityScorecard scanning: 
+[!] Missing API key for SecurityScorecard. 
+
+[*] Performing BuiltWith scan...
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for BuiltWith. 
+
+===== theHarvester: privatesever.com =====
+Read proxies.yaml from /home/raze/.theHarvester/proxies.yaml
+*******************************************************************
+*  _   _                                            _             *
+* | |_| |__   ___    /\  /\__ _ _ ____   _____  ___| |_ ___ _ __  *
+* | __|  _ \ / _ \  / /_/ / _` | '__\ \ / / _ \/ __| __/ _ \ '__| *
+* | |_| | | |  __/ / __  / (_| | |   \ V /  __/\__ \ ||  __/ |    *
+*  \__|_| |_|\___| \/ /_/ \__,_|_|    \_/ \___||___/\__\___|_|    *
+*                                                                 *
+* theHarvester 4.10.1                                             *
+* Coded by Christian Martorella                                   *
+* Edge-Security Research                                          *
+* cmartorella@edge-security.com                                   *
+*                                                                 *
+*******************************************************************
+
+[*] Target: privatesever.com 
+
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process bevigil search for word: 'privatesever.com'
+Error Message: 
+[!] Missing API key for bevigil. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for Bitbucket. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process bufferoverun search for word: 'privatesever.com'
+Error Message: 
+[!] Missing API key for bufferoverun. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to perform BuiltWith search for word: 'privatesever.com'
+A Missing Key Error occurred in builtwith: 
+[!] Missing API key for BuiltWith. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Failed to process brave search for word: 'privatesever.com'
+Error Message: 
+[!] Missing API key for Brave Search. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Censys API key is missing or invalid: 
+[!] Missing API key for Censys ID and/or Secret. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing key error occurred in criminalip: 
+[!] Missing API key for criminalip. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in dehashed: 
+[!] Missing API key for Dehashed. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for DNSDumpster. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in fullhunt: 
+[!] Missing API key for fullhunt. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Error initializing SearchGithubCode: 
+[!] Missing API key for Github. 
+A Missing Key error occurred in github-code: 
+[!] Missing API key for Github. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for HaveIBeenPwned. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter: 
+[!] Missing API key for Hunter. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Hunter How: 
+[!] Missing API key for hunterhow. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in intelx: 
+[!] Missing API key for Intelx. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+[*] Mojeek: No API key found, using default scraping mode.
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Netlas: 
+[!] Missing API key for netlas. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Unexpected error occurred in Onyphe module: 
+[!] Missing API key for onyphe. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in PentestTools search: 
+[!] Missing API key for PentestTools. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in ProjectDiscovery: 
+[!] Missing API key for ProjectDiscovery. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in RocketReach: 
+[!] Missing API key for RocketReach. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for SecurityScorecard. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred Security Trails: 
+[!] Missing API key for Securitytrail. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Shodan search: 
+[!] Missing API key for Shodan. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in Tomba: 
+[!] Missing API key for Tomba Key and/or Secret. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in venacus search: 
+[!] Missing API key for Venacus. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in virustotal search: 
+[!] Missing API key for virustotal. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in whoisxml search: 
+[!] Missing API key for whoisxml. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+A Missing Key error occurred in zoomeye: 
+[!] Missing API key for zoomeye. 
+[*] Searching Baidu. 
+	Searching results.
+[*] Searching Certspotter. 
+[*] Searching Chaos. 
+[*] Searching CRTsh. 
+[*] Searching Duckduckgo. 
+[*] Searching Gitlab. 
+[*] Searching Hackertarget. 
+[*] Searching Hudsonrock. 
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+[*] Searching Fofa. 
+[*] Searching Leaklookup. 
+LeakIX API requires authentication: "Incorrect API Key"
+[*] Searching Mojeek. 
+[*] Searching Leakix. 
+[*] Searching Otx. 
+[*] Searching Rapiddns. 
+[*] Searching Robtex. 
+[*] Searching Subdomainfinderc99. 
+[*] Searching Thc. 
+No response from ThreatCrowd API for: privatesever.com
+[*] Searching Threatcrowd. 
+[*] Searching Urlscan. 
+[*] Searching Commoncrawl. 
+[*] Windvane API key not found. Using limited unauthenticated access.
+[*] API unavailable, using fallback subdomain pattern search...
+[*] Found 3 subdomains using DNS fallback
+[*] Searching Windvane. 
+[*] Searching Subdomaincenter. 
+[*] Searching Yahoo. 
+[*] Searching Waybackarchive. 
+
+[*] ASNS found: 2
+--------------------
+AS16276
+AS49981
+
+[*] Interesting Urls found: 2
+--------------------
+https://ns20.privatesever.com/
+https://privatesever.com/
+
+[*] No LinkedIn users found.
+
+
+
+[*] LinkedIn Links found: 0
+---------------------
+
+[*] IPs found: 9
+-------------------
+144.217.76.53
+185.177.125.110
+45.14.135.55
+51.79.230.235
+70.38.12.164
+89.38.98.88
+89.39.104.94
+
+[*] No emails found.
+
+[*] No people found.
+
+[*] Hosts found: 105
+---------------------
+**.privatesever.com*****
+*.privatesever.com
+autoconfig.cp.privatesever.com
+autodiscover.cp.privatesever.com
+cp.privatesever.com
+cp.privatesever.com:144.217.76.53
+cp.privatesever.com:194.88.106.241
+cp.privatesever.com:51.79.230.235
+cp.privatesever.com:64:ff9b::90d9:4c35
+cp.privatesever.com:cp.privatesever.com
+cp.privatesever.com:cp.privatesever.com.
+cpanel.cp.privatesever.com
+cpcalendars.cp.privatesever.com
+cpcontacts.cp.privatesever.com
+da.privatesever.com
+da.privatesever.com:89.38.98.88
+da1.privatesever.com
+da1.privatesever.com:89.38.98.88
+da100.privatesever.com:89.38.98.88
+da2.privatesever.com
+da2.privatesever.com:64:ff9b::5926:6258
+da2.privatesever.com:89.38.98.88
+da200.privatesever.com:89.38.98.88
+dl.privatesever.com
+dl.privatesever.com:109.236.93.170
+dl.privatesever.com:185.177.125.110
+dl.privatesever.com:212.8.242.106
+dl.privatesever.com:64:ff9b::b9b1:7d6e
+dns7.privatesever.com
+dns8.privatesever.com
+ftp.privatesever.com
+ipv6.cp.privatesever.com
+mail.cp.privatesever.com
+mail.cp.privatesever.com:cp.privatesever.com
+mail.privatesever.com
+mail.privatesever.com:privatesever.com
+mail.privatesever.com:privatesever.com.
+mailing.privatesever.com
+mailing.privatesever.com:184.107.88.70
+mm.privatesever.com
+mm.privatesever.com:149.102.136.18
+mm1.privatesever.com
+mm1.privatesever.com:149.102.136.18
+mm2.privatesever.com
+mm2.privatesever.com:149.102.136.18
+ns10.privatesever.com
+ns10.privatesever.com:144.217.76.53
+ns10.privatesever.com:194.88.106.243
+ns10.privatesever.com:51.79.230.235
+ns15.privatesever.com
+ns15.privatesever.com:109.236.92.144
+ns15.privatesever.com:184.107.20.96
+ns15.privatesever.com:45.14.135.55
+ns15.privatesever.com:51.89.192.109
+ns16.privatesever.com
+ns16.privatesever.com:109.236.92.150
+ns16.privatesever.com:184.107.20.97
+ns16.privatesever.com:45.14.135.55
+ns16.privatesever.com:51.89.192.109
+ns16.privatesever.com:64:ff9b::2d0e:8737
+ns19.privatesever.com
+ns19.privatesever.com:184.107.88.68
+ns19.privatesever.com:185.177.125.110
+ns19.privatesever.com:212.8.242.107
+ns19.privatesever.com:51.161.209.19
+ns20.privatesever.com
+ns20.privatesever.com:184.107.88.69
+ns20.privatesever.com:185.177.125.110
+ns20.privatesever.com:212.8.242.108
+ns20.privatesever.com:51.161.209.19
+ns20.privatesever.com:64:ff9b::b9b1:7d6e
+ns21.privatesever.com
+ns21.privatesever.com:51.68.204.165
+ns21.privatesever.com:64:ff9b::3344:cca5
+ns21.privatesever.com:96.127.175.18
+ns22.privatesever.com
+ns22.privatesever.com:51.68.204.165
+ns22.privatesever.com:96.127.175.19
+ns3.privatesever.com:89.39.104.95
+ns4.privatesever.com:89.39.104.97
+ns5.privatesever.com
+ns5.privatesever.com:174.142.182.152
+ns5.privatesever.com:51.161.209.34
+ns5.privatesever.com:89.39.104.95
+ns6.privatesever.com
+ns6.privatesever.com:89.39.104.97
+ns7.privatesever.com:89.39.104.95
+ns8.privatesever.com:89.39.104.97
+ns9.privatesever.com
+ns9.privatesever.com:144.217.76.53
+ns9.privatesever.com:194.88.106.242
+ns9.privatesever.com:51.79.230.235
+sheet.privatesever.com
+ss.privatesever.com:184.107.73.104
+v1um.privatesever.com:167.86.126.208
+v2um.privatesever.com:167.86.126.208
+vpsum.privatesever.com:167.86.126.208
+webdisk.cp.privatesever.com
+webmail.cp.privatesever.com
+whm.cp.privatesever.com
+who.privatesever.com
+win.privatesever.com
+win.privatesever.com:89.39.104.94
+wp.privatesever.com
+wp.privatesever.com:45.14.135.55
+
+[*] Performing SecurityScorecard scan...
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+An exception has occurred in SecurityScorecard scanning: 
+[!] Missing API key for SecurityScorecard. 
+
+[*] Performing BuiltWith scan...
+Read api-keys.yaml from /home/raze/.theHarvester/api-keys.yaml
+
+[!] Missing API key for BuiltWith. 

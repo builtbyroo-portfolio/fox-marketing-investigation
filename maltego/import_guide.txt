@@ -1,0 +1,12 @@
+MALTEGO IMPORT GUIDE
+====================
+1. Open Maltego → Investigate → "Import Entities from CSV"
+2. Select: maltego/entities.csv
+3. Map columns:
+     Column 1 "Entity Type" → Type
+     Column 2 "Value"       → Value/Name property
+     Column 4 "Depth"       → (optional note property)
+4. Click Import
+
+Entity types: EmailAddress · PhoneNumber · Alias · Person · Domain
+              DNSName · IPv4Address · MACAddress · SSID · Location · URL

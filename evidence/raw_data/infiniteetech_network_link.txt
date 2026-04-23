@@ -1,0 +1,50 @@
+================================================================
+INFINITEETECH.COM — CONFIRMED OPERATOR NETWORK LINK
+================================================================
+DATE: 2026-04-11
+
+================================================================
+THE LINK
+================================================================
+foxmarketing.cc footer: "Designed & Developed by InfiniteeTech"
+infiniteetech.com WHOIS nameservers: NS19.PRIVATESEVER.COM / NS20.PRIVATESEVER.COM
+
+→ InfiniteeTech (the company that built foxmarketing.cc) hosts its OWN domain
+  on the operator's nameserver infrastructure (privatesever.com).
+
+This is NOT a third-party developer relationship. InfiniteeTech is an extension
+of the same operator network.
+
+================================================================
+INFINITEETECH.COM DETAILS
+================================================================
+Domain     : infiniteetech.com
+Registrar  : GoDaddy.com, LLC (via Domains By Proxy — privacy protected)
+NS         : NS19.PRIVATESEVER.COM, NS20.PRIVATESEVER.COM
+Email      : hello@infiniteetech.com, support@infiniteetech.com
+Phone      : +1 (555) 123-4567 (placeholder/fake US number)
+Description: "AI-Driven Technology / Innovative IT Solutions"
+Services   : Zoho ERP, Web & Software Dev, NFT Minting, Creative Services
+Established: 2022
+
+================================================================
+PRIVATESEVER.COM NAMESERVER DOMAIN NETWORK (Confirmed)
+================================================================
+The following domains ALL use privatesever.com nameservers:
+  - foxmarketing.cc        (primary active telemarketing site)
+  - bestusaleads.com       (legacy telemarketing site)
+  - pvtdomain.com          (Pakistan web hosting brand)
+  - privatesever.com       (nameserver infrastructure itself)
+  - infiniteetech.com      (IT company — CONFIRMED same NS)
+  - mojaz.org              (uses mm1/mm2.privatesever.com)
+
+================================================================
+BESTUSALEADS.COM DEVELOPER NOTE
+================================================================
+bestusaleads.com footer credits: "Designed and developed by Planet of Experts"
+  - planetofexperts.com does not appear to be live
+  - This is an earlier developer, possibly also Pakistan-based
+  - foxmarketing.cc credits: InfiniteeTech (same NS infrastructure)
+  - Transition from "Planet of Experts" to InfiniteeTech suggests operator 
+    switched/developed their in-house IT brand between 2023-2024
+

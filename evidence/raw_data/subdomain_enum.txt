@@ -1,0 +1,54 @@
+===== dl.pvtdomain.com (resolves to 51.161.209.19 = bestusaleads.com old server) =====
+51.161.209.19
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:19:13 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+Content-Length: 163
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: text/html
+
+<html><head><META HTTP-EQUIV="Cache-control" CONTENT="no-cache"><META HTTP-EQUIV="refresh" CONTENT="0;URL=/cgi-sys/defaultwebpage.cgi"></head><body></body></html>
+
+===== SUBDOMAIN BRUTE: foxmarketing.cc =====
+FOUND: www.foxmarketing.cc => foxmarketing.cc.
+51.79.230.235
+FOUND: mail.foxmarketing.cc => foxmarketing.cc.
+51.79.230.235
+FOUND: ftp.foxmarketing.cc => 51.79.230.235
+FOUND: monthlyreport.foxmarketing.cc => 51.79.230.235
+
+===== SUBDOMAIN BRUTE: pvtdomain.com =====
+FOUND: www.pvtdomain.com => pvtdomain.com.
+162.215.231.71
+FOUND: mail.pvtdomain.com => pvtdomain.com.
+162.215.231.71
+FOUND: ftp.pvtdomain.com => 51.161.209.19
+FOUND: cpanel.pvtdomain.com => 51.161.209.19
+FOUND: webmail.pvtdomain.com => 51.161.209.19
+FOUND: ns9.pvtdomain.com => 144.91.122.201
+144.217.76.53
+FOUND: ns10.pvtdomain.com => 144.217.76.53
+144.91.122.201
+FOUND: ns19.pvtdomain.com => 51.161.209.19
+FOUND: ns20.pvtdomain.com => 51.161.209.19
+FOUND: dl.pvtdomain.com => 51.161.209.19
+FOUND: cp.pvtdomain.com => 51.79.230.235
+
+===== SUBDOMAIN BRUTE: privatesever.com =====
+FOUND: www.privatesever.com => privatesever.com.
+51.79.230.235
+FOUND: mail.privatesever.com => privatesever.com.
+51.79.230.235
+FOUND: ftp.privatesever.com => 51.79.230.235
+FOUND: ns5.privatesever.com => 51.161.209.34
+FOUND: ns6.privatesever.com => 51.161.209.34
+FOUND: ns7.privatesever.com => 51.161.209.34
+FOUND: ns8.privatesever.com => 51.161.209.34
+FOUND: ns9.privatesever.com => 51.79.230.235
+FOUND: ns10.privatesever.com => 51.79.230.235
+FOUND: ns19.privatesever.com => 51.161.209.19
+FOUND: ns20.privatesever.com => 51.161.209.19

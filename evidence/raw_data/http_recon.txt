@@ -1,0 +1,106 @@
+===== HTTP HEADERS: foxmarketing.cc =====
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:17:51 GMT
+Server: Apache
+Last-Modified: Mon, 23 Feb 2026 19:25:17 GMT
+Accept-Ranges: bytes
+Content-Length: 25455
+Content-Type: text/html
+
+
+===== HTTP HEADERS: www.foxmarketing.cc =====
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:17:52 GMT
+Server: Apache
+Last-Modified: Mon, 23 Feb 2026 19:25:17 GMT
+Accept-Ranges: bytes
+Content-Length: 25455
+Content-Type: text/html
+
+
+===== HTTP HEADERS: monthlyreport.foxmarketing.cc =====
+HTTP/1.1 403 Forbidden
+Date: Sat, 11 Apr 2026 14:17:54 GMT
+Server: Apache
+Content-Type: text/html; charset=iso-8859-1
+
+
+===== HTTP HEADERS: cp.pvtdomain.com =====
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:17:55 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+Content-Length: 163
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: text/html
+
+HTTP/1.1 200 OK
+Date: Sat, 11 Apr 2026 14:17:55 GMT
+Server: Apache
+Last-Modified: Wed, 07 Jan 2026 00:56:51 GMT
+Accept-Ranges: bytes
+Content-Length: 163
+Cache-Control: no-cache, no-store, must-revalidate
+Pragma: no-cache
+Expires: 0
+Content-Type: text/html
+
+
+===== HTTP HEADERS: pvtdomain.com =====
+
+===== PAGE TITLE GRAB: foxmarketing.cc =====
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fox Marketing & Services | Global Lead Generation</title>
+    <meta name="description"
+                    <li><a href=".#about">About Us</a></li>
+                <a href="#contact" class="btn btn-primary">Get a Proposal</a>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact" class="btn btn-primary w-full text-center mt-4">Get a Proposal</a></li>
+                        <a href="#contact" class="btn btn-outline btn-lg">Book a Consultation</a>
+        <!-- About Section -->
+        <section id="about" class="about section-padding bg-alt">
+            <div class="container about-container">
+                <div class="about-visual animate-on-scroll fade-right">
+                            <img src="./images/customer_service_team.png" alt="Customer Service Team">
+                            <span class="text">Specialized Teams</span>
+                <div class="about-content animate-on-scroll fade-left">
+                        executed flawlessly or a dedicated offshore team managed entirely by us, we align with your
+                            <span class="feature-desc">Single campaigns to fully dedicated teams.</span>
+                    <p class="mx-auto max-w-2xl text-muted">We maintain specialized, dedicated teams to generate
+                    & Services for dedicated teams and campaigns that actually convert.</p>
+                <a href="#contact" class="btn btn-primary btn-xl shadow-glow">Start Your Campaign Setup <i
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding bg-alt">
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll fade-right">
+                            launched, or an entirely dedicated offshore team, our experts are ready to outline a
+                        <div class="contact-methods">
+                                    <span>Email Us</span>
+                                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-form-wrapper animate-on-scroll fade-left">
+                        <form id="leadForm" class="contact-form glass-card">
+
+===== ROBOTS.TXT =====
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>
+
+===== SITEMAP =====
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<title>404 Not Found</title>
+</head><body>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<p>Additionally, a 404 Not Found
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+</body></html>

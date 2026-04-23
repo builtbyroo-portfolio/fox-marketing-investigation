@@ -1,0 +1,14 @@
+protocol: TLSv1.3
+cipher-0: TLS_AES_256_GCM_SHA384
+cipher-1: TLSv1.3
+cipher-2: 256
+subject-commonName: *.foxmarketing.cc
+issuer-countryName: US
+issuer-organizationName: Let's Encrypt
+issuer-commonName: R12
+version: Version.v3
+serialNumber: 462132610402956685982267791784491798033269
+notBefore: Apr 05 17:14:34 2026 GMT
+notAfter: Jul 04 17:14:33 2026 GMT
+subjectAltName-0: *.foxmarketing.cc
+subjectAltName-1: foxmarketing.cc

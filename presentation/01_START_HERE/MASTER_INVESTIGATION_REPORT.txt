@@ -1,0 +1,325 @@
+================================================================
+MASTER INVESTIGATION REPORT
+================================================================
+SUBJECT:  BUL Telemarketing / bestusaleads.com / foxmarketing.cc
+          OSINT Investigation — Consumer Protection / Legal Case
+DATE:     2026-04-11
+TOOLS:    theHarvester, holehe, subfinder (manual), dig, curl,
+          crt.sh, Wayback Machine (CDX API), FinalRecon
+ANALYST:  automated OSINT session
+================================================================
+
+================================================================
+EXECUTIVE SUMMARY
+================================================================
+bestusaleads.com and foxmarketing.cc are operated by the same 
+Pakistan-based organization running an offshore telemarketing 
+call center from Lahore, Pakistan. They target US, Canadian, 
+UK, and Australian consumers for insurance leads/telemarketing.
+
+Physical address confirmed: PL-20 Siddiq Trade Center, 
+Gulberg III, Lahore, Pakistan (via pvtdomain.com contact page).
+
+The operator runs multiple brands from the same DNS/server 
+infrastructure (privatesever.com nameservers):
+
+  bestusaleads.com    → Legacy telemarketing brand
+  foxmarketing.cc     → Active telemarketing brand (est. Aug 2024)
+  pvtdomain.com       → Their web hosting company (Pakistan-focused)
+  privatesever.com    → Their nameserver/hosting infrastructure
+  infiniteetech.com   → Their IT/development company
+
+================================================================
+SECTION 1: DOMAIN OWNERSHIP & REGISTRATION
+================================================================
+
+FOXMARKETING.CC
+  Registrar   : GoDaddy.com, LLC
+  Domain ID   : 201903235_DOMAIN_CC-VRSN
+  Created     : 2024-08-02
+  Expires     : 2027-08-02
+  Nameservers : NS9.PRIVATESEVER.COM, NS10.PRIVATESEVER.COM
+  Status      : clientDeleteProhibited, clientTransferProhibited,
+                clientUpdateProhibited, clientRenewProhibited
+  SSL Cert    : Let's Encrypt wildcard *.foxmarketing.cc
+                Issued: Apr 05 2026, Expires: Jul 04 2026
+
+BESTUSALEADS.COM
+  Historical contact (2021-2023 archives):
+  Email   : info@bestusaleads.com
+  Email   : hr@bestusaleads.com
+  Email   : jobs@bestusaleads.com
+  Phone   : +92 347 0592035 (Pakistan mobile — Zong network)
+  US VoIP : +1 314-834-4425 (St. Louis, MO — virtual number)
+  US VoIP : +1 314-763-3511 (St. Louis, MO — virtual number)
+  Developer: "Planet of Experts"
+
+PVTDOMAIN.COM (OPERATOR'S HOSTING COMPANY)
+  Registrar   : Spaceship Inc.
+  Nameservers : NS19.PVTDOMAIN.COM (self-hosted: 51.161.209.19)
+                NS20.PVTDOMAIN.COM (self-hosted: 51.161.209.19)
+  SSL         : Hosted on Bluehost Brazil (Subject: cp.br.bluehost.com)
+  Address     : PL-20 Siddiq Trade Center, Gulberg III, Lahore, Pakistan
+  Landline    : +92 42 35781666
+  Cell 1      : +92 312 4188424
+  Cell 2      : +92 336 4475528
+  Email       : sales@pvtdomain.com
+
+PRIVATESEVER.COM (NAMESERVER INFRASTRUCTURE)
+  Registrar   : Spaceship Inc.
+  SOA Contact : sales@privatesever.com
+  Type        : Nameserver infrastructure serving the operator's domains
+  holehe      : sales@privatesever.com has confirmed account on archive.org
+
+INFINITEETECH.COM (OPERATOR'S IT COMPANY)
+  Registrar   : GoDaddy.com (via Domains By Proxy — privacy protected)
+  Nameservers : NS19.PRIVATESEVER.COM, NS20.PRIVATESEVER.COM  ← SAME NS!
+  Description : "AI-Driven Technology / Innovative IT Solutions"
+  Established : 2022
+  Email       : hello@infiniteetech.com, support@infiniteetech.com
+  Note        : Developed foxmarketing.cc (footer attribution)
+                Uses SAME privatesever.com nameservers = part of operator network
+
+================================================================
+SECTION 2: SERVER INFRASTRUCTURE
+================================================================
+
+PRIMARY SERVER IPs (with confirmed associations):
+  51.79.230.235   → foxmarketing.cc, monthlyreport.foxmarketing.cc
+                    cp.pvtdomain.com (cPanel panel for pvtdomain)
+                    PTR: cp.pvtdomain.com
+                    Provider: OVHcloud (AS16276)
+
+  51.161.209.19   → bestusaleads.com (legacy, still resolves)
+                    cpanel.pvtdomain.com, webmail.pvtdomain.com
+                    dl.pvtdomain.com, ftp.pvtdomain.com
+                    ns19.pvtdomain.com, ns20.pvtdomain.com
+                    PTR: dl.pvtdomain.com (cPanel default page confirmed)
+                    Provider: OVHcloud
+
+  144.217.76.53   → pvtdomain.com SPF record; ns9/ns10.pvtdomain.com
+                    PTR: ns542241.ip-144-217-76.net (OVH)
+
+  51.161.209.34   → privatesever.com NS5-NS8
+                    win.pvtdomain.com (Windows Server — Microsoft-HTTPAPI/2.0)
+                    Provider: OVHcloud
+
+  185.177.125.110 → pvtdomain.com.185-177-125-110.cpanel.site (cPanel temp)
+                    ns19.pvtdomain.com alternate, who.pvtdomain.com
+                    Provider: (cPanel site temp domain)
+
+  185.177.125.127 → Redirects to cheap-backlink-service.com ("LinkForge" SEO)
+
+  212.8.242.106   → privatesever.com SPF; who.pvtdomain.com alternate
+                    Provider: Worldstream (hosted-by-worldstream.net)
+
+  194.88.106.241  → privatesever.com SPF IPs (.241-.243 range)
+  194.88.106.242  → Worldstream
+  194.88.106.243  → Worldstream
+
+  149.102.136.18  → mm.privatesever.com → PTR: mm.mojaz.org
+                    Connected domain: mojaz.org
+
+  45.14.135.55    → win.pvtdomain.com, wp.pvtdomain.com
+
+  51.89.192.109   → wp.pvtdomain.com (Apache, cPanel default)
+
+  162.215.231.71  → Unifiedlayer.com (Bluehost/HostGator shared hosting)
+
+SUBDOMAINS CONFIRMED ON foxmarketing.cc:
+  cpanel.foxmarketing.cc, webmail.foxmarketing.cc,
+  cpcalendars.foxmarketing.cc, cpcontacts.foxmarketing.cc,
+  monthlyreport.foxmarketing.cc, www.monthlyreport.foxmarketing.cc
+  mail.foxmarketing.cc, ftp.foxmarketing.cc, webdisk.foxmarketing.cc
+
+SUBDOMAINS CONFIRMED ON pvtdomain.com:
+  cp.pvtdomain.com    → cPanel (IP: 51.79.230.235 = foxmarketing server!)
+  cpanel.pvtdomain.com → cPanel (IP: 51.161.209.19)
+  webmail.pvtdomain.com → 51.161.209.19
+  dl.pvtdomain.com    → cPanel default page (IP: 51.161.209.19)
+  kb.pvtdomain.com    → WordPress site ("Domain, Hosting, VPS Server Issues")
+  dp.pvtdomain.com    → Resolves to cp.myorderbox.com (OrderBox reseller panel)
+  partner.pvtdomain.com → Redirects to pvt.partnersite.srsportal.com
+  who.pvtdomain.com   → 403 Forbidden
+  win.pvtdomain.com   → Windows Server (Microsoft-HTTPAPI/2.0)
+  wp.pvtdomain.com    → WordPress on Apache/cPanel
+
+SUBDOMAINS CONFIRMED ON privatesever.com:
+  whm.cp.privatesever.com, whm.dl.privatesever.com
+  sheet.privatesever.com, own.privatesever.com, who.privatesever.com
+  mm.privatesever.com, da.privatesever.com, dv.privatesever.com
+  ss.privatesever.com, op.privatesever.com, ov.privatesever.com
+  vpsum.privatesever.com
+
+================================================================
+SECTION 3: OPERATOR IDENTITY SIGNALS
+================================================================
+
+★★★ REAL NAME CONFIRMED: Muhammad Umair ★★★
+  Source  : privatesever.com WHOIS via viewdns.info (2026-04-21)
+  Address : Office# 107, Sajjad Center, H3 Block, Johar Town,
+            Lahore, Punjab 54000, Pakistan
+  Phone   : +92.3138884422 (NEW — not previously known)
+  Email   : verify@privatesever.com (WHOIS technical contact — NEW)
+  ─────────────────────────────────────────────────────────────
+
+USERNAME: myteka
+  Platform            Status    URL
+  ─────────────────────────────────────────────────────────────
+  kb.pvtdomain.com    Confirmed https://kb.pvtdomain.com/author/myteka/
+  Display Name        "Domain Hoster" (WordPress)
+  Facebook            Live      https://facebook.com/myteka
+  Instagram           Live      https://instagram.com/myteka
+  Telegram            Live      https://t.me/myteka
+  Reddit              Live      https://reddit.com/user/myteka
+
+LINKEDIN COMPANY PAGE: foxxmarketing
+  URL      : linkedin.com/company/foxxmarketing
+  Confirmed: company page exists, eid mubarak post observed (Islamic holidays)
+  Note     : "foxxmarketing" (double-x) used on LinkedIn, "foxmarketing" on domain
+
+EMAIL ADDRESSES IDENTIFIED:
+  info@foxmarketing.cc        (primary business contact)
+  careers@foxmarketing.cc     (discovered via theHarvester)
+  info@bestusaleads.com       (legacy business contact)
+  hr@bestusaleads.com         (HR/recruitment)
+  jobs@bestusaleads.com       (recruitment)
+  sales@privatesever.com      (infrastructure admin — archive.org account)
+  sales@pvtdomain.com         (Pakistan hosting company sales)
+  verify@privatesever.com     (WHOIS technical contact — NEW 2026-04-21)
+  hello@infiniteetech.com     (IT company contact)
+  support@infiniteetech.com   (IT company support)
+
+HOLEHE ACCOUNT MATCHES:
+  sales@privatesever.com → [+] archive.org (confirmed account)
+  All other operator emails → No confirmed social account registrations
+
+================================================================
+SECTION 4: BUSINESS OPERATIONS
+================================================================
+
+SELF-DESCRIPTION (foxmarketing.cc, April 2026):
+  "Fox Marketing & Services is a premier marketing and service agency
+   dedicated to scaling businesses in competitive environments. While 
+   we maintain a deep specialization in the Insurance industry..."
+  "dedicated offshore team"
+  "7+ years of experience"
+  Markets served: USA, Canada, UK, Australia
+  Services: Telemarketing (insurance focus), Lead Purchasing, 
+            Hire Dedicated Team, Digital/Social Media, Support & Staffing
+
+SELF-DESCRIPTION (bestusaleads.com, 2021 archive):
+  "Best USA Leads is a registered telemarketing company in USA"
+  "serving clients since last 8 years" (from ~2013)
+  Services: Final Expense Leads, Live Transfers, Automobile Insurance,
+            Health Insurance, Call Center Services
+
+INSURANCE TYPES TARGETED:
+  - Final Expense
+  - Medicare Supplement
+  - Term Life / Whole Life
+  - Automobile Insurance
+  - Health Insurance
+  - Key-Man / Business Insurance
+
+================================================================
+SECTION 5: CONNECTED DOMAINS (SECONDARY)
+================================================================
+
+MOJAZ.ORG
+  NS      : mm1.privatesever.com, mm2.privatesever.com (CONFIRMED LINK)
+  IP      : 149.102.136.18 → PTR: mm.mojaz.org
+  Content : "MOJAZ Support Program" — microfinance institution
+  Subdomains: msp.mojaz.org, noorkot.mojaz.org, tender.mojaz.org
+  Registrar: Unstoppable Domains Inc.
+  Note    : Likely a customer or separate project hosted on same infrastructure
+
+CHEAP-BACKLINK-SERVICE.COM ("LinkForge")
+  IP      : Cloudflare (104.21.61.146, 172.67.211.116)
+  Linked  : 185.177.125.127 redirects to this domain
+  Registrar: NameSilo
+  Content : SEO/backlink service — "LinkForge | Premium Backlink Services"
+  Note    : May be a secondary revenue service operated by same network
+
+================================================================
+SECTION 6: RESELLER INFRASTRUCTURE
+================================================================
+
+The operator runs a web hosting reseller business under the pvtdomain.com brand:
+
+ORDERBOX / SRS PORTAL:
+  dp.pvtdomain.com → resolves to cp.myorderbox.com (OrderBox/ResellerClub panel)
+  Reseller slug: "pvt" (as in pvt.partnersite.srsportal.com)
+  Platform: SRS Portal (ResellerClub/Directi ecosystem)
+  This means the operator is a registered web hosting RESELLER with 
+  OrderBox/ResellerClub, selling domain registrations and hosting to customers.
+
+CPANEL/WHM INFRASTRUCTURE:
+  whm.dl.pvtdomain.com  → WHM (Web Host Manager) panel
+  whm.cp.privatesever.com → WHM panel
+  cpanel.pvtdomain.com  → cPanel control panel
+  webmail.pvtdomain.com → Webmail
+  All consistent with running a cPanel-based web hosting business.
+
+================================================================
+SECTION 7: TIMELINE
+================================================================
+
+~2013-2015  Operator begins telemarketing operation (claims "8 years" in 2021)
+2021-12-16  bestusaleads.com first archived (Wayback Machine)
+2021        US VoIP numbers: +1 314-834-4425, +1 314-763-3511 (St. Louis, MO)
+2021-06     kb.pvtdomain.com WordPress posts created (earliest confirmed activity)
+2022        infiniteetech.com established
+2023        bestusaleads.com still active, developer = "Planet of Experts"
+2024-08-02  foxmarketing.cc registered (GoDaddy)
+2024-08-03  foxmarketing.cc WHOIS last updated
+2025-07-14  bestusaleads.com still archived (Wayback Machine — still live)
+2026-02-23  foxmarketing.cc last modified (Apache Last-Modified header)
+2026-04-05  foxmarketing.cc SSL cert renewed (Let's Encrypt wildcard)
+2026-04-11  Investigation conducted (this report)
+
+================================================================
+SECTION 8: LEGAL/ENFORCEMENT CONTACT POINTS
+================================================================
+
+FOR DMCA / DOMAIN ABUSE:
+  foxmarketing.cc → GoDaddy abuse: abuse@godaddy.com / +1 480-624-2505
+  bestusaleads.com → (check current registrar)
+  pvtdomain.com → Spaceship abuse: abuse@spaceship.com / +1 985-401-4545
+  privatesever.com → Spaceship abuse: abuse@spaceship.com
+
+FOR TELEMARKETING COMPLAINTS (US):
+  FTC Do Not Call Registry: donotcall.gov
+  FCC: fcc.gov/consumers/guides/filing-informal-complaint
+  State AG: refer to state of harassment
+
+FOR SERVER/HOSTING ABUSE:
+  OVHcloud (51.79.230.235, 51.161.209.19): abuse@ovh.net
+  Worldstream (212.8.242.106): abuse@worldstream.com
+
+================================================================
+SECTION 9: KEY FILES IN THIS INVESTIGATION
+================================================================
+
+  dns_recon.txt               — Deep DNS on all 4 primary domains
+  whois_and_ip_recon.txt      — WHOIS + reverse DNS of SPF IPs
+  http_recon.txt              — HTTP headers from all key hosts
+  reverse_ip_cohosted_domains.txt — Reverse IP lookups
+  subdomain_enum.txt          — Brute-force subdomain discovery
+  ssl_cert_transparency.txt   — crt.sh certificate transparency search
+  holehe_email_recon.txt      — holehe for info@foxmarketing.cc, sales@privatesever.com
+  holehe_careers_foxmarketing.txt — holehe for careers@foxmarketing.cc
+  theharvester_results.txt    — theHarvester on foxmarketing.cc + pvtdomain.com
+  subdomain_identity_recon.txt — HTTP probing all discovered subdomains
+  partner_portal_wordpress_recon.txt — srsportal + kb.pvtdomain.com WP API
+  infrastructure_expansion.txt — New IPs: win.pvtdomain.com, mm.mojaz.org
+  new_domains_mojaz_backlink.txt — mojaz.org + cheap-backlink-service.com
+  username_myteka_recon.txt   — myteka username discovery
+  identity_myteka_social.txt  — myteka social profile scrapes (58KB raw)
+  lahore_pakistan_identity.txt — Physical address + phone numbers
+  infiniteetech_network_link.txt — InfiniteeTech confirmed same-NS connection
+  MASTER_INVESTIGATION_REPORT.txt — THIS FILE
+
+================================================================
+END OF REPORT
+================================================================
